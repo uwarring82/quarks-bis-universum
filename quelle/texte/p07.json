@@ -1,0 +1,111 @@
+{
+ "id": "p07",
+ "text": [
+  {
+   "satz": "Bei zehntausend Kilometern sehen wir die ganze Erde: Ihr mittlerer Durchmesser beträgt 12.742 Kilometer.",
+   "quellen": [
+    {
+     "name": "NASA Earth Fact Sheet",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+   ]
+  },
+  {
+   "satz": "Sie ist keine exakte Kugel, denn am Äquator ist ihr Durchmesser rund 43 Kilometer größer als von Pol zu Pol.",
+   "quellen": [
+    {
+     "name": "NASA Earth Fact Sheet",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+   ]
+  },
+  {
+   "satz": "Bei einem Globus von einem Meter Durchmesser wären das nur etwa 3,4 Millimeter.",
+   "quellen": [
+    {
+     "name": "NASA Earth Fact Sheet",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+   ]
+  },
+  {
+   "satz": "Die feinen Beulen im Schwerefeld der Erde haben Satelliten wie GOCE der ESA vermessen.",
+   "quellen": [
+    {
+     "name": "ESA",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/FutureEO/GOCE/Earth_s_gravity_revealed_in_unprecedented_detail"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "1h1f_gYNujg": {
+   "inhalt": [
+    {
+     "satz": "Harald Lesch erzählt, wie man im 18. Jahrhundert stritt, ob die Erde an den Polen eher gestreckt wie ein Ei oder abgeflacht wie eine Pampelmuse ist.",
+     "quellen": []
+    },
+    {
+     "satz": "Vermessungen der Schwerkraft aus dem All zeigen, dass auch die Ozeane „Berge“ aus Wasser haben, die einem Globus leichte Beulen verpassen würden.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Abplattung der Erde ist gesichert: Der Radius beträgt am Äquator 6378,137 und am Pol 6356,752 Kilometer.",
+     "quellen": [
+      {
+       "name": "NASA Earth Fact Sheet",
+       "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+      }
+     ]
+    },
+    {
+     "satz": "Die Fläche, die ein ruhender Ozean allein unter der Schwerkraft bilden würde, heißt Geoid; ESA stellte 2011 ein damals besonders genaues Modell aus GOCE-Daten vor.",
+     "quellen": [
+      {
+       "name": "ESA",
+       "url": "https://www.esa.int/Applications/Observing_the_Earth/FutureEO/GOCE/Earth_s_gravity_revealed_in_unprecedented_detail"
+      }
+     ]
+    }
+   ]
+  },
+  "CFrP6QfbC2g": {
+   "inhalt": [
+    {
+     "satz": "Das Video zeigt ein Jahr der Erde, aufgenommen von der Kamera EPIC auf dem Satelliten DSCOVR aus rund 1,6 Millionen Kilometern (einer Million Meilen) Entfernung.",
+     "quellen": []
+    },
+    {
+     "satz": "Alle zwei Stunden entstand ein neues Bild; man sieht ziehende Wolken und Wettersysteme, Wüsten, Wälder und Meere in verschiedenen Blautönen.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Kamera liefert noch immer Bilder: Auf der EPIC-Seite stehen Aufnahmen vom 23. Dezember 2026.",
+     "quellen": [
+      {
+       "name": "NASA EPIC",
+       "url": "https://epic.gsfc.nasa.gov/"
+      }
+     ]
+    },
+    {
+     "satz": "An diesem Tag war der Satellit rund 1,38 Millionen Kilometer von der Erde entfernt, mehr als das Dreifache des mittleren Mondabstands.",
+     "quellen": [
+      {
+       "name": "NASA EPIC",
+       "url": "https://epic.gsfc.nasa.gov/"
+      },
+      {
+       "name": "NASA Moon Fact Sheet",
+       "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

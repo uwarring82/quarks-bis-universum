@@ -1,0 +1,92 @@
+{
+ "id": "p03",
+ "text": [
+  {
+   "satz": "Auf der Skala von Kilometern steht LIGO: zwei Detektoren in den USA mit jeweils 4 Kilometer langen, luftleeren Armen.",
+   "quellen": [
+    {
+     "name": "LIGO Caltech",
+     "url": "https://www.ligo.caltech.edu/page/facts"
+    }
+   ]
+  },
+  {
+   "satz": "Ein Arm ist damit fast 25-mal so lang, wie der Turm des Ulmer Münsters hoch ist.",
+   "quellen": [
+    {
+     "name": "LIGO Caltech",
+     "url": "https://www.ligo.caltech.edu/page/facts"
+    },
+    {
+     "name": "Ulm/Neu-Ulm Touristik",
+     "url": "https://tourismus.ulm.de/en/discover/ulm-and-neu-ulm/sights/historical-sights/muenster-ulm"
+    }
+   ]
+  },
+  {
+   "satz": "Laserlicht in den beiden Armen wird überlagert, und so zeigt sich, wenn eine Gravitationswelle die Armlängen minimal verändert.",
+   "quellen": [
+    {
+     "name": "LIGO Caltech",
+     "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+    }
+   ]
+  },
+  {
+   "satz": "Am 14. September 2015 wurden solche Wellen erstmals gemessen; sie stammten von zwei zusammenstoßenden Schwarzen Löchern.",
+   "quellen": [
+    {
+     "name": "Nobelpreis",
+     "url": "https://www.nobelprize.org/prizes/physics/2017/press-release/"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "tQ_teIUb3tE": {
+   "inhalt": [
+    {
+     "satz": "Die Animation zeigt, wie die beiden LIGO-Observatorien in Hanford und Livingston arbeiten: Ein Laserstrahl wird geteilt, läuft durch zwei 4 Kilometer lange Arme und wird wieder überlagert.",
+     "quellen": []
+    },
+    {
+     "satz": "Eine durchlaufende Gravitationswelle streckt und staucht die Arme abwechselnd, was im Video stark übertrieben dargestellt ist, und das Signal am Detektor beginnt zu flackern.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Das Prinzip gilt weiter; die Videobeschreibung nennt 200 Reflexionen, LIGO selbst spricht heute von etwa 300.",
+     "quellen": [
+      {
+       "name": "LIGO Caltech",
+       "url": "https://www.ligo.caltech.edu/page/ligos-ifo"
+      }
+     ]
+    },
+    {
+     "satz": "Das Video erschien zur ersten Entdeckung; dafür gab es 2017 den Physik-Nobelpreis.",
+     "quellen": [
+      {
+       "name": "Nobelpreis",
+       "url": "https://www.nobelprize.org/prizes/physics/2017/press-release/"
+      }
+     ]
+    },
+    {
+     "satz": "LIGO, Virgo und KAGRA haben ihren gemeinsamen vierten Messlauf im November 2025 beendet; der im Mai 2026 vorgelegte Katalog zählt, mit Daten bis Januar 2025, 390 Kandidaten für Signale.",
+     "quellen": [
+      {
+       "name": "LIGO Caltech",
+       "url": "https://www.ligo.caltech.edu/news/ligo20251118"
+      },
+      {
+       "name": "LIGO-Virgo-KAGRA (arXiv)",
+       "url": "https://arxiv.org/abs/2605.27225"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

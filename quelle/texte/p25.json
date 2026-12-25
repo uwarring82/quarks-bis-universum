@@ -1,0 +1,181 @@
+{
+ "id": "p25",
+ "text": [
+  {
+   "satz": "Auf Karten von Millionen Galaxien erkennt man das kosmische Netz: Galaxien und Galaxienhaufen bilden Stränge, dazwischen liegen riesige Leerräume.",
+   "quellen": [
+    {
+     "name": "NSF NOIRLab: DESI map flythrough",
+     "url": "https://noirlab.edu/public/videos/noirlab2610d/"
+    }
+   ]
+  },
+  {
+   "satz": "Das Instrument DESI hat dafür mehr als 47 Millionen Galaxien und Quasare räumlich vermessen.",
+   "quellen": [
+    {
+     "name": "NSF NOIRLab, 15. April 2026: DESI-Karte",
+     "url": "https://noirlab.edu/public/news/noirlab2610/"
+    }
+   ]
+  },
+  {
+   "satz": "Aus solchen Karten lesen Forschende ab, wie sich das Universum ausgedehnt hat; dass die Ausdehnung immer schneller wird, zeigten 1998 zwei Teams anhand ferner Sternexplosionen.",
+   "quellen": [
+    {
+     "name": "NSF NOIRLab, 15. April 2026: DESI-Karte",
+     "url": "https://noirlab.edu/public/news/noirlab2610/"
+    },
+    {
+     "name": "Nobelpreis, Pressemitteilung 2011",
+     "url": "https://www.nobelprize.org/prizes/physics/2011/press-release/"
+    }
+   ]
+  },
+  {
+   "satz": "Als Ursache gilt die Dunkle Energie, deren Natur unbekannt ist.",
+   "quellen": [
+    {
+     "name": "Nobelpreis, Pressemitteilung 2011",
+     "url": "https://www.nobelprize.org/prizes/physics/2011/press-release/"
+    }
+   ]
+  },
+  {
+   "satz": "Zum Vergleich: Wäre die Milchstraße ein Teller von 27 Zentimetern, wäre eine Milliarde Lichtjahre eine Strecke von 2,7 Kilometern.",
+   "quellen": [
+    {
+     "name": "NASA Science: Galaxies",
+     "url": "https://science.nasa.gov/universe/galaxies/"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "10AmLZT7Prg": {
+   "inhalt": [
+    {
+     "satz": "Ein einminütiger Flug ohne Sprache durch die 3D-Karte von DESI: Jeder Punkt ist eine Galaxie, und sichtbar werden die Stränge und Leerräume des kosmischen Netzes.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=10AmLZT7Prg"
+      },
+      {
+       "name": "NSF NOIRLab: DESI map flythrough",
+       "url": "https://noirlab.edu/public/videos/noirlab2610d/"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Karte aus fünf Jahren Beobachtung wurde im April 2026 vorgestellt; DESI beobachtet bis 2028 weiter.",
+     "quellen": [
+      {
+       "name": "NSF NOIRLab, 15. April 2026: DESI-Karte",
+       "url": "https://noirlab.edu/public/news/noirlab2610/"
+      }
+     ]
+    },
+    {
+     "satz": "Die ersten Ergebnisse zur Dunklen Energie aus dem ganzen Datensatz werden für 2027 erwartet.",
+     "quellen": [
+      {
+       "name": "NSF NOIRLab, 15. April 2026: DESI-Karte",
+       "url": "https://noirlab.edu/public/news/noirlab2610/"
+      }
+     ]
+    }
+   ]
+  },
+  "72nUP-tkm7s": {
+   "inhalt": [
+    {
+     "satz": "Die Kamera zoomt in das nördliche Himmelsmosaik des Weltraumteleskops Euclid, das fast 500 Gigapixel groß ist.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=72nUP-tkm7s"
+      }
+     ]
+    },
+    {
+     "satz": "Es besteht aus 740 Aufnahmen von Herbst 2024 und Frühjahr 2025 und deckt 367 Quadratgrad am Nordhimmel ab.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=72nUP-tkm7s"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Am 12. November 2026 veröffentlichte die ESA die erste große Euclid-Datensammlung mit über 900 Millionen Galaxien.",
+     "quellen": [
+      {
+       "name": "ESA, 12. November 2026: Euclid DR1",
+       "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe"
+      }
+     ]
+    },
+    {
+     "satz": "Sie ist die Grundlage für eine 3D-Karte; vollständig soll diese erste Datenveröffentlichung Mitte 2027 sein.",
+     "quellen": [
+      {
+       "name": "ESA, 12. November 2026: Euclid DR1",
+       "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe"
+      }
+     ]
+    }
+   ]
+  },
+  "0ZGIX7N-n7Y": {
+   "inhalt": [
+    {
+     "satz": "Harald Lesch behandelt auf Deutsch die beschleunigte Ausdehnung des Universums und die Frage, was hinter der Dunklen Energie steckt.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=0ZGIX7N-n7Y"
+      }
+     ]
+    },
+    {
+     "satz": "Die Ergebnisse des Dark Energy Survey werden dabei wie in einem Gerichtsverfahren geprüft.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=0ZGIX7N-n7Y"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Seit dem Video von 2023 gibt es Neues: Daten von DESI deuteten 2025 zusammen mit anderen Messungen darauf hin, dass sich die Dunkle Energie mit der Zeit verändern könnte, was aber noch keine gesicherte Entdeckung ist.",
+     "quellen": [
+      {
+       "name": "Upload-Datum (YouTube)",
+       "url": "https://www.youtube.com/watch?v=0ZGIX7N-n7Y"
+      },
+      {
+       "name": "Fermilab, 19. März 2025: DESI",
+       "url": "https://news.fnal.gov/2025/03/new-desi-results-strengthen-hints-that-dark-energy-may-evolve/"
+      }
+     ]
+    },
+    {
+     "satz": "Der Dark Energy Survey hat 2026 die Auswertung von Galaxienverteilung und Gravitationslinsen aus seinen vollen sechs Beobachtungsjahren vorgelegt.",
+     "quellen": [
+      {
+       "name": "DES Collaboration 2026, Year 6 (arXiv)",
+       "url": "https://arxiv.org/abs/2601.14559"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

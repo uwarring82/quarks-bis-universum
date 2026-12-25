@@ -1,0 +1,88 @@
+{
+ "id": "p01",
+ "text": [
+  {
+   "satz": "Meereswellen entstehen meist durch den Wind.",
+   "quellen": [
+    {
+     "name": "NOAA",
+     "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html"
+    }
+   ]
+  },
+  {
+   "satz": "Sie transportieren Energie, aber nicht das Wasser selbst über den Ozean.",
+   "quellen": [
+    {
+     "name": "NOAA",
+     "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html"
+    }
+   ]
+  },
+  {
+   "satz": "Tsunamis werden dagegen vor allem durch Seebeben oder Vulkanausbrüche unter dem Meer ausgelöst und wachsen erst im flacher werdenden Wasser zu großer Höhe.",
+   "quellen": [
+    {
+     "name": "NOAA",
+     "url": "https://oceanservice.noaa.gov/facts/tsunami.html"
+    }
+   ]
+  },
+  {
+   "satz": "Vor Nazaré in Portugal surfte Sebastian Steudtner 2020 eine 26,21 Meter hohe Welle, so hoch wie gut 14 Menschen von 1,83 Metern übereinander.",
+   "quellen": [
+    {
+     "name": "Guinness World Records",
+     "url": "https://www.guinnessworldrecords.com/news/2022/5/sebastian-steudtner-surfs-giant-wave-and-smashes-world-record-705874"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "x_K1MgUG4vQ": {
+   "inhalt": [
+    {
+     "satz": "Terra X erklärt, wie Wind Wellen erzeugt, warum sie am Strand brechen und wie Tsunamis entstehen.",
+     "quellen": []
+    },
+    {
+     "satz": "Außerdem geht es um die Riesenwellen vor Nazaré, für die die Form des Meeresbodens vor der Küste verantwortlich ist.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Guinness erkannte Steudtners Ritt von 2020 mit 26,21 Metern als Rekord an.",
+     "quellen": [
+      {
+       "name": "Guinness World Records",
+       "url": "https://www.guinnessworldrecords.com/news/2022/5/sebastian-steudtner-surfs-giant-wave-and-smashes-world-record-705874"
+      }
+     ]
+    },
+    {
+     "satz": "2024 meldete Porsche, ein Partner des Surfers, eine mit Drohne gemessene Welle von 28,57 Metern; die offizielle Bestätigung stand damals noch aus.",
+     "quellen": [
+      {
+       "name": "Porsche Newsroom",
+       "url": "https://newsroom.porsche.com/en/2024/innovation/porsche-engineering-big-wave-surfer-sebastian-steudtner-drone-technology-35899.html"
+      }
+     ]
+    },
+    {
+     "satz": "„Monsterwellen“ nennt man auch unerwartete Wellen auf offener See, die mehr als doppelt so hoch sind wie die Wellen ringsum; die Wellen von Nazaré entstehen dagegen durch die Form des Meeresbodens.",
+     "quellen": [
+      {
+       "name": "NOAA",
+       "url": "https://oceanservice.noaa.gov/facts/roguewaves.html"
+      },
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=x_K1MgUG4vQ"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

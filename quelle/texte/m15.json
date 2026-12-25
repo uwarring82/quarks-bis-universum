@@ -1,0 +1,96 @@
+{
+ "id": "m15",
+ "text": [
+  {
+   "satz": "Protonen und Neutronen sind die Bausteine der Atomkerne und bestehen selbst aus Quarks und Gluonen.",
+   "quellen": [
+    {
+     "name": "US-Energieministerium",
+     "url": "https://www.energy.gov/science/doe-explainsquarks-and-gluons"
+    },
+    {
+     "name": "US-Energieministerium",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei"
+    }
+   ]
+  },
+  {
+   "satz": "Der Ladungsradius des Protons beträgt rund 0,84 Femtometer, also 0,84 · 10⁻¹⁵ Meter.",
+   "quellen": [
+    {
+     "name": "NIST, CODATA",
+     "url": "https://physics.nist.gov/cgi-bin/cuu/Value?rp"
+    }
+   ]
+  },
+  {
+   "satz": "Die Quarks im Proton sind fast masselos und Gluonen ganz ohne Masse; der größte Teil der Masse stammt nach E = mc² aus der Energie ihrer starken Wechselwirkung.",
+   "quellen": [
+    {
+     "name": "Brookhaven National Laboratory",
+     "url": "https://www.bnl.gov/eic/science.php"
+    }
+   ]
+  },
+  {
+   "satz": "Wie Quarks und Gluonen ein Proton bilden, ist noch nicht vollständig verstanden.",
+   "quellen": [
+    {
+     "name": "Brookhaven National Laboratory",
+     "url": "https://www.bnl.gov/eic/science.php"
+    }
+   ]
+  },
+  {
+   "satz": "Wäre das Proton eine Murmel von 1 Zentimeter Durchmesser, dann hätte ein Wasserstoffatom einen Durchmesser von rund 630 Metern.",
+   "quellen": [
+    {
+     "name": "NIST, CODATA",
+     "url": "https://physics.nist.gov/cgi-bin/cuu/Value?rp"
+    },
+    {
+     "name": "NIST, CODATA",
+     "url": "https://physics.nist.gov/cgi-bin/cuu/Value?bohrrada0"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "D3TActz4wf0": {
+   "inhalt": [
+    {
+     "satz": "Der Physiker Richard Milner vom MIT und der Physiker Rolf Ent vom Jefferson Lab stellen ein Projekt vor, in dem Kunst und Wissenschaft das Innere des Protons neu darstellen.",
+     "quellen": []
+    },
+    {
+     "satz": "Statt fester Kugeln zeigen die Animationen Quarks und Gluonen, die einen Spin haben, sich bewegen und entstehen und verschwinden können.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Das Video steht seit Januar 2025 bei YouTube; die Frage, wie genau Quarks und Gluonen das Proton aufbauen, ist weiter offen.",
+     "quellen": [
+      {
+       "name": "Brookhaven National Laboratory",
+       "url": "https://www.bnl.gov/eic/science.php"
+      }
+     ]
+    },
+    {
+     "satz": "Antworten soll der Elektron-Ionen-Collider in Brookhaven liefern, der Elektronen mit Protonen und Atomkernen zusammenstoßen lassen wird; der Baubeginn war für Juni 2026 angekündigt.",
+     "quellen": [
+      {
+       "name": "Brookhaven National Laboratory",
+       "url": "https://www.bnl.gov/newsroom/news.php?a=222875"
+      },
+      {
+       "name": "Brookhaven National Laboratory",
+       "url": "https://www.bnl.gov/eic/science.php"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

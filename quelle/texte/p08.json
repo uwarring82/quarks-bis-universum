@@ -1,0 +1,88 @@
+{
+ "id": "p08",
+ "text": [
+  {
+   "satz": "Bei hunderttausend Kilometern und mehr wird der Raum zwischen Himmelskörpern sichtbar: Der Mond umkreist die Erde in einem mittleren Abstand von 384.400 Kilometern.",
+   "quellen": [
+    {
+     "name": "NASA Moon Fact Sheet",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    }
+   ]
+  },
+  {
+   "satz": "In diese Lücke würden rund 30 Erdkugeln nebeneinander passen.",
+   "quellen": [
+    {
+     "name": "NASA Moon Fact Sheet",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+    },
+    {
+     "name": "NASA Earth Fact Sheet",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+   ]
+  },
+  {
+   "satz": "Auch der Riesenplanet Saturn gehört in diese Größenordnung: Sein Durchmesser am Äquator ist mit 120.536 Kilometern etwa 9,4-mal so groß wie der der Erde.",
+   "quellen": [
+    {
+     "name": "NASA Saturn Fact Sheet",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html"
+    }
+   ]
+  },
+  {
+   "satz": "Aus der Mondumlaufbahn haben Menschen 1968 mit Apollo 8 erstmals gesehen, wie die Erde über der Mondlandschaft aufgeht.",
+   "quellen": [
+    {
+     "name": "NASA Goddard",
+     "url": "https://svs.gsfc.nasa.gov/4593"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "LHbFIieK-uo": {
+   "inhalt": [
+    {
+     "satz": "Die Visualisierung stellt den Moment nach, in dem die Besatzung von Apollo 8 die Erde hinter dem Mond aufgehen sah und fotografierte, mit Daten der Mondsonde LRO und dem Originalton an Bord.",
+     "quellen": []
+    },
+    {
+     "satz": "Der Autor Andrew Chaikin führt als Sprecher in die Szene ein.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Darstellung des Ereignisses vom 24. Dezember 1968 bleibt gültig.",
+     "quellen": [
+      {
+       "name": "NASA Goddard",
+       "url": "https://svs.gsfc.nasa.gov/4593"
+      }
+     ]
+    },
+    {
+     "satz": "Im April 2026 flogen mit Artemis II wieder Menschen um den Mond: eine vierköpfige Besatzung, bis zu 252.756 Meilen (rund 406.800 Kilometer) von der Erde entfernt.",
+     "quellen": [
+      {
+       "name": "NASA",
+       "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+      }
+     ]
+    },
+    {
+     "satz": "Dabei fotografierten sie am 6. April, wie die Erde hinter dem Mond untergeht.",
+     "quellen": [
+      {
+       "name": "NASA",
+       "url": "https://www.nasa.gov/image-article/earthset/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

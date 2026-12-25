@@ -1,0 +1,51 @@
+{
+ "id": "p11",
+ "text": [
+  {
+   "satz": "Von der Erde zur Sonne sind es rund 150 Millionen Kilometer; diese Strecke heißt Astronomische Einheit und ist auf genau 149.597.870.700 Meter festgelegt.",
+   "quellen": [
+    {
+     "name": "NASA JPL",
+     "url": "https://ssd.jpl.nasa.gov/astro_par.html"
+    }
+   ]
+  },
+  {
+   "satz": "Das Licht braucht dafür etwa 499 Sekunden, also gut 8 Minuten.",
+   "quellen": [
+    {
+     "name": "NASA JPL",
+     "url": "https://ssd.jpl.nasa.gov/astro_par.html"
+    }
+   ]
+  },
+  {
+   "satz": "Ein Auto mit 100 Kilometern pro Stunde wäre ohne Pause rund 171 Jahre unterwegs.",
+   "quellen": [
+    {
+     "name": "NASA JPL",
+     "url": "https://ssd.jpl.nasa.gov/astro_par.html"
+    }
+   ]
+  },
+  {
+   "satz": "1961 bestimmte man die Strecke mit Radarechos von der Venus.",
+   "quellen": [
+    {
+     "name": "NASA",
+     "url": "https://www.nasa.gov/image-article/march-1961-antennas-conducted-radar-experiments/"
+    }
+   ]
+  },
+  {
+   "satz": "Die Sonde Parker Solar Probe kommt der Sonne bis auf etwa 6,2 Millionen Kilometer nahe.",
+   "quellen": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/mission/parker-solar-probe/"
+    }
+   ]
+  }
+ ],
+ "videos": {}
+}

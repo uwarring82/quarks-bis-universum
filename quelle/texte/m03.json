@@ -1,0 +1,88 @@
+{
+ "id": "m03",
+ "text": [
+  {
+   "satz": "Ein Schneekristall ist ein einzelner Eiskristall, in dem die Wassermoleküle in einem sechseckigen Gitter angeordnet sind; daher die sechszählige Form.",
+   "quellen": [
+    {
+     "name": "SnowCrystals.com, Kenneth Libbrecht",
+     "url": "https://www.snowcrystals.com/science/science.html"
+    }
+   ]
+  },
+  {
+   "satz": "Eine Schneeflocke kann auch aus Hunderten oder Tausenden zusammengeklebten Kristallen bestehen.",
+   "quellen": [
+    {
+     "name": "SnowCrystals.com, Kenneth Libbrecht",
+     "url": "https://www.snowcrystals.com/science/science.html"
+    }
+   ]
+  },
+  {
+   "satz": "Welche Form wächst, hängt von Temperatur und Feuchtigkeit ab, was teilweise noch immer ein Rätsel ist.",
+   "quellen": [
+    {
+     "name": "SnowCrystals.com, Kenneth Libbrecht",
+     "url": "https://www.snowcrystals.com/morphology/morphology.html"
+    }
+   ]
+  },
+  {
+   "satz": "Sternförmige Kristalle können bis zu 5 Millimeter groß werden.",
+   "quellen": [
+    {
+     "name": "SnowCrystals.com, Kenneth Libbrecht",
+     "url": "https://www.snowcrystals.com/guide/guide.html"
+    }
+   ]
+  },
+  {
+   "satz": "Das ist das 250-Fache des Durchmessers eines Wolkentröpfchens von 20 Mikrometern.",
+   "quellen": [
+    {
+     "name": "SnowCrystals.com, Kenneth Libbrecht",
+     "url": "https://www.snowcrystals.com/guide/guide.html"
+    },
+    {
+     "name": "LibreTexts",
+     "url": "https://geo.libretexts.org/Bookshelves/Meteorology_and_Climate_Science/Atmospheric_Processes_and_Phenomena/07%3A_Precipitation_Processes/7.01%3A_Introduction"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "n9nK1tQPJKQ": {
+   "inhalt": [
+    {
+     "satz": "Harald Lesch geht der Frage nach, ob es zwei identische Schneeflocken geben kann oder ob sie so verschieden sind wie Fingerabdrücke.",
+     "quellen": []
+    },
+    {
+     "satz": "Die Schneekristallbilder stammen von Kenneth Libbrecht.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Weiterhin gilt: Weil jeder Kristall auf seinem eigenen Weg durch die Wolke wechselnde Bedingungen erlebt, sehen keine zwei genau gleich aus.",
+     "quellen": [
+      {
+       "name": "SnowCrystals.com, Kenneth Libbrecht",
+       "url": "https://www.snowcrystals.com/science/science.html"
+      }
+     ]
+    },
+    {
+     "satz": "Im Labor hat Libbrecht allerdings „eineiige Zwillinge“ gezüchtet, indem er zwei winzige Keime nahezu denselben Bedingungen aussetzte.",
+     "quellen": [
+      {
+       "name": "SnowCrystals.com, Kenneth Libbrecht",
+       "url": "https://www.snowcrystals.com/science/science.html"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

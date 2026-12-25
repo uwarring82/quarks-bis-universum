@@ -1,0 +1,85 @@
+{
+ "id": "z2009",
+ "text": [
+  {
+   "satz": "„The Known Universe“ entstand 2009 am American Museum of Natural History unter der Regie von Carter Emmart.",
+   "quellen": [
+    {
+     "name": "Videobeschreibung (YouTube)",
+     "url": "https://www.youtube.com/watch?v=17jymDn0W6U"
+    }
+   ]
+  },
+  {
+   "satz": "Der Flug führt vom Himalaya durch die Atmosphäre ins All bis zum Nachleuchten des Urknalls.",
+   "quellen": [
+    {
+     "name": "Videobeschreibung (YouTube)",
+     "url": "https://www.youtube.com/watch?v=17jymDn0W6U"
+    }
+   ]
+  },
+  {
+   "satz": "Sterne, Planeten und Quasare beruhen dabei auf dem Digital Universe Atlas, einer vierdimensionalen Karte, die das Museum pflegt.",
+   "quellen": [
+    {
+     "name": "Videobeschreibung (YouTube)",
+     "url": "https://www.youtube.com/watch?v=17jymDn0W6U"
+    }
+   ]
+  },
+  {
+   "satz": "Kleine Skalen wie Zellen oder Atome kommen nicht vor, der Film beginnt bei den Bergen.",
+   "quellen": [
+    {
+     "name": "Videobeschreibung (YouTube)",
+     "url": "https://www.youtube.com/watch?v=17jymDn0W6U"
+    }
+   ]
+  },
+  {
+   "satz": "Kurz nach „Cosmic Voyage“ hatte sich das Weltbild stark verändert: 1998 zeigten zwei Teams, dass sich das Universum immer schneller ausdehnt, was man der Dunklen Energie zuschreibt.",
+   "quellen": [
+    {
+     "name": "Nobelpreis, Pressemitteilung 2011",
+     "url": "https://www.nobelprize.org/prizes/physics/2011/press-release/"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "17jymDn0W6U": {
+   "inhalt": [
+    {
+     "satz": "Ein Flug vom Himalaya durch die Atmosphäre und das schwarze All bis zum Nachleuchten des Urknalls, gestaltet nach den Daten des Digital Universe Atlas.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=17jymDn0W6U"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Vom selben Museum gibt es seit 2023 eine neue Fassung in 360 Grad.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=17jymDn0W6U"
+      }
+     ]
+    },
+    {
+     "satz": "Neuere Daten, etwa von Euclid im November 2026, erweitern die Karten der Galaxien erheblich.",
+     "quellen": [
+      {
+       "name": "ESA, 12. November 2026: Euclid DR1",
+       "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

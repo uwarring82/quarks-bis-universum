@@ -1,0 +1,55 @@
+{
+ "id": "eames",
+ "text": [
+  {
+   "satz": "Ray und Charles Eames waren ein amerikanisches Ehepaar, das als Designteam mit seinem Büro in Los Angeles arbeitete.",
+   "quellen": [
+    {
+     "name": "Cabinet Magazine, Ausgabe 44: Adventure on the Vertical",
+     "url": "https://www.cabinetmagazine.org/issues/44/dorrian.php"
+    }
+   ]
+  },
+  {
+   "satz": "Bekannt wurden sie durch Entwürfe wie ihre Stühle und zunehmend durch Ausstellungen und Filme, unter anderem im Auftrag von IBM.",
+   "quellen": [
+    {
+     "name": "Cabinet Magazine, Ausgabe 44: Adventure on the Vertical",
+     "url": "https://www.cabinetmagazine.org/issues/44/dorrian.php"
+    }
+   ]
+  },
+  {
+   "satz": "Schon in „2ⁿ“ von 1961, einem zweiminütigen Guckkastenfilm für die Ausstellung „Mathematica“, machten sie mit Potenzen Größenordnungen anschaulich.",
+   "quellen": [
+    {
+     "name": "Eames Foundation: Powers of Ten",
+     "url": "https://eamesfoundation.org/work/powers-of-ten-and-the-relative-size-of-things-in-the-universe"
+    },
+    {
+     "name": "Eames Office (YouTube)",
+     "url": "https://www.youtube.com/watch?v=2OuJhaqeUbo"
+    }
+   ]
+  },
+  {
+   "satz": "Ihr Film „Powers of Ten“ von 1977, angeregt durch Kees Boekes Buch, ist eines ihrer bekanntesten Werke.",
+   "quellen": [
+    {
+     "name": "Eames Foundation: Powers of Ten",
+     "url": "https://eamesfoundation.org/work/powers-of-ten-and-the-relative-size-of-things-in-the-universe"
+    }
+   ]
+  },
+  {
+   "satz": "1998 wurde er in das National Film Registry der Library of Congress aufgenommen.",
+   "quellen": [
+    {
+     "name": "Eames Foundation: Powers of Ten",
+     "url": "https://eamesfoundation.org/work/powers-of-ten-and-the-relative-size-of-things-in-the-universe"
+    }
+   ]
+  }
+ ],
+ "videos": {}
+}

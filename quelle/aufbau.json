@@ -1,0 +1,402 @@
+{
+ "rahmen": {
+  "start": "MgCrtINSQcE",
+  "weitere": [
+   "0fKBhvDjuy0",
+   "7WhRJV_bAiE",
+   "hy2cxmHuEAs"
+  ]
+ },
+ "skalen": [
+  {
+   "id": "m18",
+   "exponent": -18,
+   "name": "Quarks, Elektron, Higgs",
+   "videos": [
+    "so2nCu2Jkbc",
+    "ACD_qndPwws"
+   ],
+   "weitere": [
+    "df4LoJph76A",
+    "hALgS90XCLc",
+    "ygWwiAIxTHw"
+   ]
+  },
+  {
+   "id": "m15",
+   "exponent": -15,
+   "name": "Proton und Neutron",
+   "videos": [
+    "D3TActz4wf0"
+   ],
+   "weitere": [
+    "FDedSwzaaH4",
+    "mBfJAcPOLrM"
+   ]
+  },
+  {
+   "id": "m14",
+   "exponent": -14,
+   "name": "Atomkern",
+   "videos": [
+    "MAoOJp-tod4",
+    "rzq5J_5TZSQ"
+   ],
+   "weitere": []
+  },
+  {
+   "id": "m11",
+   "exponent": -11,
+   "name": "Die Elektronenhülle",
+   "videos": [],
+   "weitere": []
+  },
+  {
+   "id": "m10",
+   "exponent": -10,
+   "name": "Atom",
+   "videos": [
+    "oSCX78-8-q0",
+    "i9HgolTQlrE",
+    "cWf1OUVUObw"
+   ],
+   "weitere": [
+    "xA4QWwaweWA",
+    "nnAL_A-eb_w",
+    "FR21qcg856g"
+   ]
+  },
+  {
+   "id": "m09",
+   "exponent": -9,
+   "name": "Moleküle, Kristalle, DNA",
+   "videos": [
+    "vHgIr0yFVVU",
+    "jnLRl_74BZs"
+   ],
+   "weitere": [
+    "uqQlwYv8VQI",
+    "1vm3od_UmFg",
+    "aQQJQLeMxHg"
+   ]
+  },
+  {
+   "id": "m07",
+   "exponent": -7,
+   "name": "Viren und Lichtwellen",
+   "videos": [
+    "LoVJCx6XXMM",
+    "A9tKncAdlHQ"
+   ],
+   "weitere": []
+  },
+  {
+   "id": "m05",
+   "exponent": -5,
+   "name": "Wolkentröpfchen",
+   "videos": [
+    "SR6JcgJ2Kg8"
+   ],
+   "weitere": []
+  },
+  {
+   "id": "m03",
+   "exponent": -3,
+   "name": "Schneekristalle",
+   "videos": [
+    "n9nK1tQPJKQ"
+   ],
+   "weitere": []
+  },
+  {
+   "id": "p00",
+   "exponent": 0,
+   "name": "Der Mensch und seine Umgebung",
+   "videos": [
+    "gdvkK_P-9Ig",
+    "OfN426C7t2s"
+   ],
+   "weitere": [
+    "XpHOSdM5TqY"
+   ]
+  },
+  {
+   "id": "p01",
+   "exponent": 1,
+   "name": "Meereswellen",
+   "videos": [
+    "x_K1MgUG4vQ"
+   ],
+   "weitere": []
+  },
+  {
+   "id": "p02",
+   "exponent": 2,
+   "name": "Gebäude und Berge",
+   "videos": [],
+   "weitere": []
+  },
+  {
+   "id": "p03",
+   "exponent": 3,
+   "name": "Kilometer: LIGO",
+   "videos": [
+    "tQ_teIUb3tE"
+   ],
+   "weitere": []
+  },
+  {
+   "id": "p06",
+   "exponent": 6,
+   "name": "Blick aus dem Orbit",
+   "videos": [
+    "lNwWOul4i9Y"
+   ],
+   "weitere": [
+    "IgFGl9YL1yg"
+   ]
+  },
+  {
+   "id": "p07",
+   "exponent": 7,
+   "name": "Die ganze Erde",
+   "videos": [
+    "1h1f_gYNujg",
+    "CFrP6QfbC2g"
+   ],
+   "weitere": []
+  },
+  {
+   "id": "p08",
+   "exponent": 8,
+   "name": "Erde und Mond",
+   "videos": [
+    "LHbFIieK-uo"
+   ],
+   "weitere": []
+  },
+  {
+   "id": "p09",
+   "exponent": 9,
+   "name": "Die Sonne",
+   "videos": [
+    "6stwaHL6Ces",
+    "SgTBMzjuqX0"
+   ],
+   "weitere": [
+    "mvPH_gDMarw"
+   ]
+  },
+  {
+   "id": "p11",
+   "exponent": 11,
+   "name": "Von der Erde zur Sonne",
+   "videos": [],
+   "weitere": []
+  },
+  {
+   "id": "p12",
+   "exponent": 12,
+   "name": "Das Planetensystem",
+   "videos": [
+    "iFMzT9csjwM",
+    "0Ke0s62W4yY"
+   ],
+   "weitere": [
+    "N7ezarEYKxk",
+    "xrGAQCq9BMU"
+   ]
+  },
+  {
+   "id": "p14",
+   "exponent": 14,
+   "name": "Rand des Sonnensystems",
+   "videos": [
+    "6Sd0nwb6dd4"
+   ],
+   "weitere": []
+  },
+  {
+   "id": "p17",
+   "exponent": 17,
+   "name": "Nächste Sterne und Exoplaneten",
+   "videos": [
+    "ok_tCFwah9A",
+    "lysJduOqads",
+    "Ge8rgEWmFiQ"
+   ],
+   "weitere": []
+  },
+  {
+   "id": "p18",
+   "exponent": 18,
+   "name": "Nebel und Sternentstehung",
+   "videos": [
+    "t1zfaWwqEEs",
+    "L7vcwsHGsOY"
+   ],
+   "weitere": []
+  },
+  {
+   "id": "p20",
+   "exponent": 20,
+   "name": "Zentrum der Milchstraße",
+   "videos": [
+    "Zml0dZCjaFw",
+    "brIDRYQGbrQ"
+   ],
+   "weitere": [
+    "tVEMu_u2eZA"
+   ]
+  },
+  {
+   "id": "p21",
+   "exponent": 21,
+   "name": "Die Milchstraße",
+   "videos": [
+    "ke460IeOaFg",
+    "WHS8eBfVFFA"
+   ],
+   "weitere": []
+  },
+  {
+   "id": "p22",
+   "exponent": 22,
+   "name": "Lokale Gruppe und Dunkle Materie",
+   "videos": [
+    "1GpPtfhB7s4"
+   ],
+   "weitere": [
+    "fqjSgZdo5XE"
+   ]
+  },
+  {
+   "id": "p23",
+   "exponent": 23,
+   "name": "Galaxienhaufen",
+   "videos": [
+    "FJmMnUuhpC8"
+   ],
+   "weitere": [
+    "4IIEJlSwuXo"
+   ]
+  },
+  {
+   "id": "p24",
+   "exponent": 24,
+   "name": "Das kosmische Netz",
+   "videos": [],
+   "weitere": []
+  },
+  {
+   "id": "p25",
+   "exponent": 25,
+   "name": "Die Karte der Galaxien",
+   "videos": [
+    "10AmLZT7Prg",
+    "72nUP-tkm7s",
+    "0ZGIX7N-n7Y"
+   ],
+   "weitere": [
+    "BtpjMNFHsfw",
+    "iyuPCxVXbAI"
+   ]
+  },
+  {
+   "id": "p27",
+   "exponent": 27,
+   "name": "Das beobachtbare Universum",
+   "videos": [
+    "M2CWaLU6eMI",
+    "WaHs0mzd5N0"
+   ],
+   "weitere": [
+    "_TcBToMoMLo"
+   ]
+  }
+ ],
+ "zeitreise": [
+  {
+   "id": "z1957",
+   "jahr": 1957,
+   "werk": "Cosmic View (Buch von Kees Boeke)",
+   "videos": []
+  },
+  {
+   "id": "z1968",
+   "jahr": 1968,
+   "werk": "Cosmic Zoom und A Rough Sketch",
+   "videos": [
+    "VgfwCrKe_Fk"
+   ]
+  },
+  {
+   "id": "z1977",
+   "jahr": 1977,
+   "werk": "Powers of Ten",
+   "videos": [
+    "MgCrtINSQcE"
+   ]
+  },
+  {
+   "id": "z1996",
+   "jahr": 1996,
+   "werk": "Cosmic Voyage",
+   "videos": []
+  },
+  {
+   "id": "z2009",
+   "jahr": 2009,
+   "werk": "The Known Universe",
+   "videos": [
+    "17jymDn0W6U"
+   ]
+  },
+  {
+   "id": "z2023",
+   "jahr": 2023,
+   "werk": "The Known Universe in 360°",
+   "videos": [
+    "N79TowJOHHE"
+   ]
+  },
+  {
+   "id": "z2026",
+   "jahr": 2026,
+   "werk": "Euclid-Mosaik und DESI-Karte",
+   "videos": [
+    "72nUP-tkm7s",
+    "10AmLZT7Prg"
+   ]
+  }
+ ],
+ "erzaehler": [
+  {
+   "id": "feynman",
+   "name": "Richard Feynman",
+   "videos": [
+    "OfN426C7t2s"
+   ],
+   "links": [
+    {
+     "text": "Fun to Imagine bei der BBC (alle Folgen, Englisch)",
+     "url": "https://www.bbc.co.uk/archive/richard-feynman/z6bhd6f"
+    },
+    {
+     "text": "Messenger Lectures: offizielle Fassung bei Caltech (Englisch)",
+     "url": "https://www.feynmanlectures.caltech.edu/messenger.html"
+    }
+   ]
+  },
+  {
+   "id": "lesch",
+   "name": "Harald Lesch",
+   "videos": []
+  },
+  {
+   "id": "eames",
+   "name": "Ray und Charles Eames",
+   "videos": []
+  }
+ ]
+}

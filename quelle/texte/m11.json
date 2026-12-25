@@ -1,0 +1,59 @@
+{
+ "id": "m11",
+ "text": [
+  {
+   "satz": "Um den winzigen Atomkern liegt die Elektronenhülle, die wir uns als Wolke vorstellen können.",
+   "quellen": [
+    {
+     "name": "US-Energieministerium",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei"
+    }
+   ]
+  },
+  {
+   "satz": "Sie bestimmt die chemischen Eigenschaften eines Stoffes.",
+   "quellen": [
+    {
+     "name": "US-Energieministerium",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei"
+    }
+   ]
+  },
+  {
+   "satz": "Niels Bohr schlug 1913 ein Modell des Wasserstoffatoms vor, in dem Elektronen nur bestimmte Bahnen und Energien haben können; 1926 stellte Erwin Schrödinger eine Wellengleichung auf, mit der sich die Energien der Elektronen im Atom genau berechnen lassen.",
+   "quellen": [
+    {
+     "name": "Nobelpreis",
+     "url": "https://www.nobelprize.org/prizes/physics/1922/bohr/facts/"
+    },
+    {
+     "name": "Nobelpreis, Schrödinger",
+     "url": "https://www.nobelprize.org/prizes/physics/1933/schrodinger/facts/"
+    }
+   ]
+  },
+  {
+   "satz": "Ein Maß für die Größe ist der Bohrsche Radius von rund 53 Billionstel Metern.",
+   "quellen": [
+    {
+     "name": "NIST, CODATA",
+     "url": "https://physics.nist.gov/cgi-bin/cuu/Value?bohrrada0"
+    }
+   ]
+  },
+  {
+   "satz": "Wäre ein Proton 1 Millimeter groß, hätte ein Wasserstoffatom einen Durchmesser von rund 63 Metern.",
+   "quellen": [
+    {
+     "name": "NIST, CODATA",
+     "url": "https://physics.nist.gov/cgi-bin/cuu/Value?rp"
+    },
+    {
+     "name": "NIST, CODATA",
+     "url": "https://physics.nist.gov/cgi-bin/cuu/Value?bohrrada0"
+    }
+   ]
+  }
+ ],
+ "videos": {}
+}

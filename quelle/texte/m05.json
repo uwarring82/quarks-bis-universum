@@ -1,0 +1,75 @@
+{
+ "id": "m05",
+ "text": [
+  {
+   "satz": "Wolken bestehen aus unzähligen Tröpfchen; ein typisches Wolkentröpfchen hat einen Durchmesser von etwa 20 Mikrometern, also 0,02 Millimetern.",
+   "quellen": [
+    {
+     "name": "LibreTexts",
+     "url": "https://geo.libretexts.org/Bookshelves/Meteorology_and_Climate_Science/Atmospheric_Processes_and_Phenomena/07%3A_Precipitation_Processes/7.01%3A_Introduction"
+    }
+   ]
+  },
+  {
+   "satz": "Ein durchschnittlicher Regentropfen ist etwa 100-mal so breit.",
+   "quellen": [
+    {
+     "name": "LibreTexts",
+     "url": "https://geo.libretexts.org/Bookshelves/Meteorology_and_Climate_Science/Atmospheric_Processes_and_Phenomena/07%3A_Precipitation_Processes/7.01%3A_Introduction"
+    }
+   ]
+  },
+  {
+   "satz": "Weil das Volumen mit der dritten Potenz wächst, steckt in ihm so viel Wasser wie in rund einer Million Tröpfchen.",
+   "quellen": [
+    {
+     "name": "LibreTexts",
+     "url": "https://geo.libretexts.org/Bookshelves/Meteorology_and_Climate_Science/Atmospheric_Processes_and_Phenomena/07%3A_Precipitation_Processes/7.01%3A_Introduction"
+    }
+   ]
+  },
+  {
+   "satz": "Untersucht werden die Tröpfchen direkt in der Wolke, etwa mit Messgeräten an einem Fesselballon.",
+   "quellen": [
+    {
+     "name": "Max-Planck-Gesellschaft",
+     "url": "https://www.mpg.de/26906062/how-does-rain-form-in-warm-shallow-clouds"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "SR6JcgJ2Kg8": {
+   "inhalt": [
+    {
+     "satz": "Der Film „Poesie der Wolken“ stellt die Forschung des Max-Planck-Instituts für Dynamik und Selbstorganisation zur Mikrophysik der Wolken vor.",
+     "quellen": []
+    },
+    {
+     "satz": "Es geht darum, wie Wolken und Regen zusammenhängen und was in jedem einzelnen Tropfen passiert.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Das Video zeigt den Stand von 2015.",
+     "quellen": [
+      {
+       "name": "Max Planck Society",
+       "url": "https://www.youtube.com/watch?v=SR6JcgJ2Kg8"
+      }
+     ]
+    },
+    {
+     "satz": "Im August 2026 berichtete ein Max-Planck-Team, dass sich Tröpfchen in flachen Haufenwolken in Bereichen von weniger als einem Meter zusammenballen, wo möglicherweise der Regen beginnt.",
+     "quellen": [
+      {
+       "name": "Max-Planck-Gesellschaft",
+       "url": "https://www.mpg.de/26906062/how-does-rain-form-in-warm-shallow-clouds"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "id": "m18",
+ "text": [
+  {
+   "satz": "Hier treffen wir auf Quarks und Elektronen, die nach heutigem Wissen Elementarteilchen sind, also nicht aus kleineren Teilen bestehen.",
+   "quellen": [
+    {
+     "name": "CERN",
+     "url": "https://home.cern/science/physics/standard-model"
+    },
+    {
+     "name": "US-Energieministerium",
+     "url": "https://www.energy.gov/science/doe-explainsquarks-and-gluons"
+    }
+   ]
+  },
+  {
+   "satz": "Das Standardmodell der Teilchenphysik kennt sechs Quarks und sechs Leptonen, zu denen das Elektron gehört.",
+   "quellen": [
+    {
+     "name": "CERN",
+     "url": "https://home.cern/science/physics/standard-model"
+    }
+   ]
+  },
+  {
+   "satz": "Am Beschleuniger HERA wurden Elektronen und Protonen aufeinandergeschossen: Eine Ausdehnung der Quarks zeigte sich dabei nicht; mit 95 Prozent Sicherheit ist ihr Radius kleiner als 0,43 · 10⁻¹⁸ Meter.",
+   "quellen": [
+    {
+     "name": "ZEUS-Kollaboration (arXiv)",
+     "url": "https://arxiv.org/abs/1604.01280"
+    }
+   ]
+  },
+  {
+   "satz": "Wäre ein Proton eine Kugel von 10 Metern Radius, hätte ein Quark darin höchstens einen Radius von etwa 5 Millimetern.",
+   "quellen": [
+    {
+     "name": "ZEUS-Kollaboration (arXiv)",
+     "url": "https://arxiv.org/abs/1604.01280"
+    },
+    {
+     "name": "NIST, CODATA",
+     "url": "https://physics.nist.gov/cgi-bin/cuu/Value?rp"
+    }
+   ]
+  },
+  {
+   "satz": "Auch das Higgs-Teilchen gehört hierher: Es wurde 2012 am CERN entdeckt und belegt das Feld, durch das Elementarteilchen wie Quarks und Elektronen ihre Masse erhalten.",
+   "quellen": [
+    {
+     "name": "CERN",
+     "url": "https://home.cern/science/physics/higgs-boson"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "so2nCu2Jkbc": {
+   "inhalt": [
+    {
+     "satz": "Die erste Folge einer dreiteiligen Reihe des CERN erklärt auf Englisch, wie man das Higgs-Teilchen im Labor erzeugt.",
+     "quellen": []
+    },
+    {
+     "satz": "Sie ist der erste Schritt eines „Rezepts“ in drei Schritten, mit dem Physikerinnen und Physiker neue Teilchen entdecken.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Entdeckung des Higgs-Teilchens von 2012 ist fester Bestand der Physik.",
+     "quellen": [
+      {
+       "name": "CERN",
+       "url": "https://home.cern/science/physics/higgs-boson"
+      }
+     ]
+    },
+    {
+     "satz": "Der dritte Messlauf des Beschleunigers LHC endete im Juni 2026; nun wird er bis etwa Mitte 2030 zum leistungsstärkeren HiLumi-LHC umgebaut.",
+     "quellen": [
+      {
+       "name": "CERN",
+       "url": "https://home.cern/science/long-shutdown-3/"
+      }
+     ]
+    }
+   ]
+  },
+  "ACD_qndPwws": {
+   "inhalt": [
+    {
+     "satz": "Harald Lesch erklärt, was das Higgs-Teilchen besonders macht, warum es erst so spät entdeckt wurde und weshalb man es „Gottesteilchen“ genannt hat.",
+     "quellen": []
+    },
+    {
+     "satz": "Peter Higgs hatte das Teilchen 1964 vorhergesagt, entdeckt wurde es 2012.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "François Englert und Peter Higgs erhielten 2013 den Nobelpreis für die Theorie, die mit dem Fund bestätigt wurde.",
+     "quellen": [
+      {
+       "name": "Nobelpreis",
+       "url": "https://www.nobelprize.org/prizes/physics/2013/summary/"
+      }
+     ]
+    },
+    {
+     "satz": "Offen ist noch, wie das Higgs-Teilchen mit sich selbst wechselwirkt: Im Sommer 2026 haben die Experimente ATLAS und CMS dazu neue Grenzen vorgestellt, beobachtet ist der Vorgang aber noch nicht.",
+     "quellen": [
+      {
+       "name": "CERN",
+       "url": "https://home.cern/atlas-and-cms-narrow-in-on-double-higgs-production/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

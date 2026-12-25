@@ -1,0 +1,50 @@
+{
+ "id": "p24",
+ "text": [
+  {
+   "satz": "Auf den größten Skalen sind die Galaxien nicht gleichmäßig verteilt, sondern bilden Haufen, Wände und Fäden, zwischen denen riesige Leerräume liegen: das kosmische Netz.",
+   "quellen": [
+    {
+     "name": "NASA Science: Galaxies",
+     "url": "https://science.nasa.gov/universe/galaxies/"
+    },
+    {
+     "name": "NASA Science: Large Scale Structures",
+     "url": "https://science.nasa.gov/universe/galaxies/large-scale-structures"
+    }
+   ]
+  },
+  {
+   "satz": "Eine dieser Strukturen, die Sloan Great Wall, erstreckt sich über etwa 1,4 Milliarden Lichtjahre.",
+   "quellen": [
+    {
+     "name": "NASA Science: Large Scale Structures",
+     "url": "https://science.nasa.gov/universe/galaxies/large-scale-structures"
+    }
+   ]
+  },
+  {
+   "satz": "Die Fäden aus Dunkler Materie selbst sind unsichtbar, doch 2025 zeigte das Very Large Telescope das schwach leuchtende Gas eines solchen Fadens, der zwei ferne Galaxien auf einer Länge von 3 Millionen Lichtjahren verbindet.",
+   "quellen": [
+    {
+     "name": "ESO, Picture of the Week potw2504a",
+     "url": "https://eso.org/public/images/potw2504a/"
+    }
+   ]
+  },
+  {
+   "satz": "Zum Vergleich: Wäre die Milchstraße ein Teller von 27 Zentimetern, wäre die Sloan Great Wall rund 3,8 Kilometer lang.",
+   "quellen": [
+    {
+     "name": "NASA Science: Large Scale Structures",
+     "url": "https://science.nasa.gov/universe/galaxies/large-scale-structures"
+    },
+    {
+     "name": "NASA Science: Galaxies",
+     "url": "https://science.nasa.gov/universe/galaxies/"
+    }
+   ]
+  }
+ ],
+ "videos": {}
+}

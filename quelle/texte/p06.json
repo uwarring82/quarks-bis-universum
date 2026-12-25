@@ -1,0 +1,83 @@
+{
+ "id": "p06",
+ "text": [
+  {
+   "satz": "Bei tausend Kilometern blicken wir aus der Umlaufbahn: Die Internationale Raumstation ISS kreist in 370 bis 460 Kilometern Höhe.",
+   "quellen": [
+    {
+     "name": "ESA",
+     "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/ISS_International_Space_Station"
+    }
+   ]
+  },
+  {
+   "satz": "Sie fliegt mit rund 27.500 Kilometern pro Stunde und legt 1000 Kilometer in etwa zwei Minuten zurück.",
+   "quellen": [
+    {
+     "name": "ESA",
+     "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/ISS_International_Space_Station"
+    }
+   ]
+  },
+  {
+   "satz": "Aus 400 Kilometern Höhe liegt der Horizont rund 2300 Kilometer entfernt, wie sich aus dem Erdradius berechnen lässt.",
+   "quellen": [
+    {
+     "name": "NASA Earth Fact Sheet",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+   ]
+  },
+  {
+   "satz": "Wie die Erde von dort aussieht, zeigen die Fotos der Besatzungen.",
+   "quellen": [
+    {
+     "name": "ESA",
+     "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Astronauts/Alexander_Gerst"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "lNwWOul4i9Y": {
+   "inhalt": [
+    {
+     "satz": "Der sechsminütige Zeitraffer setzt 12.500 Aufnahmen zusammen, die der ESA-Astronaut Alexander Gerst während seiner sechsmonatigen Mission „Blue Dot“ auf der ISS machte.",
+     "quellen": []
+    },
+    {
+     "satz": "Zu sehen sind Polarlichter, Sonnenaufgänge, Wolken, Ozeane, Blitze, Städte bei Nacht, die Milchstraße und die dünne Hülle der Atmosphäre.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Der Blick aus der Umlaufbahn, den die Aufnahmen von 2014 zeigen, ist unverändert gültig; Gerst flog 2018 ein zweites Mal zur ISS und war dort auch Kommandant.",
+     "quellen": [
+      {
+       "name": "ESA",
+       "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Astronauts/Alexander_Gerst"
+      },
+      {
+       "name": "DLR",
+       "url": "https://www.dlr.de/en/latest/news/2018/4/20181220_alexander-gerst-back-on-earth/"
+      }
+     ]
+    },
+    {
+     "satz": "Die NASA plant, die Station bis 2030 zu betreiben und danach auf kommerzielle Stationen umzusteigen; ein im Dezember 2026 vom US-Kongress beschlossenes Gesetz, das noch unterzeichnet werden muss, verlangt ständig Menschen in der Erdumlaufbahn bis September 2032.",
+     "quellen": [
+      {
+       "name": "NASA",
+       "url": "https://www.nasa.gov/faqs-the-international-space-station-transition-plan/"
+      },
+      {
+       "name": "SpacePolicyOnline, 18. Dezember 2026",
+       "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

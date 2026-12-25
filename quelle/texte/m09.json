@@ -1,0 +1,111 @@
+{
+ "id": "m09",
+ "text": [
+  {
+   "satz": "Wie Atome in Kristallen angeordnet sind, lässt sich mit Röntgenstrahlen entschlüsseln.",
+   "quellen": [
+    {
+     "name": "Nobelpreis",
+     "url": "https://www.nobelprize.org/prizes/physics/1914/summary/"
+    },
+    {
+     "name": "Nobelpreis 1915",
+     "url": "https://www.nobelprize.org/prizes/physics/1915/summary/"
+    }
+   ]
+  },
+  {
+   "satz": "Dass Kristalle Röntgenstrahlen beugen, entdeckte Max von Laue; dafür erhielt er den Nobelpreis für Physik 1914.",
+   "quellen": [
+    {
+     "name": "Nobelpreis",
+     "url": "https://www.nobelprize.org/prizes/physics/1914/summary/"
+    }
+   ]
+  },
+  {
+   "satz": "Auch unser Erbgut ist ein Molekül: Die DNA besteht aus zwei Strängen, die sich wie eine verdrehte Leiter umeinander winden.",
+   "quellen": [
+    {
+     "name": "National Human Genome Research Institute",
+     "url": "https://www.genome.gov/genetics-glossary/Double-Helix"
+    }
+   ]
+  },
+  {
+   "satz": "Diese Doppelhelix ist in ihrer häufigsten Form rund 2 Nanometer breit, sodass 500.000 davon nebeneinander 1 Millimeter ergeben.",
+   "quellen": [
+    {
+     "name": "Lancaster University",
+     "url": "https://www.lancaster.ac.uk/fas/psych/glossary/dna_double_helix/"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "vHgIr0yFVVU": {
+   "inhalt": [
+    {
+     "satz": "Der Film des Forschungszentrums DESY führt von Max von Laues Entdeckung von 1912 zur Röntgenlichtquelle PETRA III in Hamburg.",
+     "quellen": []
+    },
+    {
+     "satz": "Mit der Röntgenstrukturanalyse lässt sich der Aufbau von Materialien bis zu den Atomen entschlüsseln, etwa für Solarzellen, Datenspeicher und Arzneimittel.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Seit dem 31. August 2026 läuft bei PETRA III eine lange Betriebspause, die laut Plan bis zum 7. April 2027 dauert.",
+     "quellen": [
+      {
+       "name": "DESY",
+       "url": "https://photon-science.desy.de/facilities/petra_iii/schedules/operating_schedule/index_eng.html"
+      }
+     ]
+    },
+    {
+     "satz": "Als Nachfolger ist PETRA IV geplant: Der Wissenschaftsrat hat das Vorhaben empfohlen, die Förderentscheidung liegt beim Bundesforschungsministerium (Stand 2026).",
+     "quellen": [
+      {
+       "name": "DESY",
+       "url": "https://photon-science.desy.de/news__events/news__highlights/desy's_future_project_petra_iv_wins_over_the_german_science_council/index_eng.html"
+      }
+     ]
+    }
+   ]
+  },
+  "jnLRl_74BZs": {
+   "inhalt": [
+    {
+     "satz": "Forschende von IBM in Zürich und der Universität Utrecht zeigen, wie sie 2009 erstmals den chemischen Aufbau eines einzelnen Pentacen-Moleküls abgebildet haben.",
+     "quellen": []
+    },
+    {
+     "satz": "Dafür nutzten sie ein Rasterkraftmikroskop im Ultrahochvakuum bei rund minus 268 Grad Celsius.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Arbeit erschien 2009 in „Science“.",
+     "quellen": [
+      {
+       "name": "Science",
+       "url": "https://doi.org/10.1126/science.1176210"
+      }
+     ]
+    },
+    {
+     "satz": "2012 ging die Gruppe weiter: Mit derselben Art von Mikroskop konnte sie sogar unterschiedlich starke Bindungen in Molekülen unterscheiden.",
+     "quellen": [
+      {
+       "name": "Science",
+       "url": "https://doi.org/10.1126/science.1225621"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

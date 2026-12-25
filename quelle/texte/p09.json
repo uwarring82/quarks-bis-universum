@@ -1,0 +1,111 @@
+{
+ "id": "p09",
+ "text": [
+  {
+   "satz": "Die Sonne ist ein Stern mit rund 1,39 Millionen Kilometern Durchmesser.",
+   "quellen": [
+    {
+     "name": "NASA Sun Fact Sheet",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+    }
+   ]
+  },
+  {
+   "satz": "Etwa 109 Erdkugeln nebeneinander ergeben den Durchmesser der Sonne.",
+   "quellen": [
+    {
+     "name": "NASA Sun Fact Sheet",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html"
+    },
+    {
+     "name": "NASA Earth Fact Sheet",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+    }
+   ]
+  },
+  {
+   "satz": "Raumsonden wie Solar Orbiter zeigen auf der Sonnenoberfläche eine körnige Struktur, dunkle Flecken und heißes Material in Bewegung.",
+   "quellen": [
+    {
+     "name": "ESA",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/New_full_Sun_views_show_sunspots_fields_and_restless_plasma"
+    }
+   ]
+  },
+  {
+   "satz": "Die Aktivität der Sonne schwankt in einem Zyklus von etwa elf Jahren.",
+   "quellen": [
+    {
+     "name": "Met Office",
+     "url": "https://www.metoffice.gov.uk/blog/2026/declining-phase-for-suns-activity-but-whats-next"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "6stwaHL6Ces": {
+   "inhalt": [
+    {
+     "satz": "Harald Lesch erklärt, dass die Sonne (Stand 2023) wieder aktiver wird, Sonnenflecken größer werden und Sonnenstürme sich häufen.",
+     "quellen": []
+    },
+    {
+     "satz": "Er fragt, womit wir rechnen müssen und was passiert, wenn uns ein gewaltiger Sonnensturm trifft.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Am 10. Mai 2024 traf der erste Sturm der höchsten Stufe G5 seit über zwei Jahrzehnten die Erde; er brachte Polarlichter in ungewöhnlich südliche Breiten, richtete aber keine katastrophalen Schäden an.",
+     "quellen": [
+      {
+       "name": "NASA",
+       "url": "https://science.nasa.gov/science-research/heliophysics/what-nasa-is-learning-from-the-biggest-geomagnetic-storm-in-20-years/"
+      }
+     ]
+    },
+    {
+     "satz": "Nach Einschätzung des britischen Wetterdienstes vom Januar 2026 ist das Maximum des Zyklus wohl überschritten; starke Stürme bleiben möglich.",
+     "quellen": [
+      {
+       "name": "Met Office",
+       "url": "https://www.metoffice.gov.uk/blog/2026/declining-phase-for-suns-activity-but-whats-next"
+      }
+     ]
+    }
+   ]
+  },
+  "SgTBMzjuqX0": {
+   "inhalt": [
+    {
+     "satz": "Das Video führt über Bilder von Solar Orbiter: die körnige Oberfläche mit Flecken, eine Karte des Magnetfelds, die Bewegung des Materials und die äußere Atmosphäre, die Korona, im ultravioletten Licht.",
+     "quellen": []
+    },
+    {
+     "satz": "Die Ansichten der ganzen Sonne sind jeweils Mosaike aus 25 Einzelbildern, aufgenommen aus weniger als 74 Millionen Kilometern Entfernung.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die am 22. März 2023 aufgenommenen Bilder waren bei ihrer Veröffentlichung laut ESA die höchstaufgelösten Gesamtansichten der sichtbaren Sonnenoberfläche.",
+     "quellen": [
+      {
+       "name": "ESA",
+       "url": "https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/New_full_Sun_views_show_sunspots_fields_and_restless_plasma"
+      }
+     ]
+    },
+    {
+     "satz": "Im März 2025 gelangen Solar Orbiter zudem die ersten klaren Blicke auf den Südpol der Sonne.",
+     "quellen": [
+      {
+       "name": "ESA",
+       "url": "https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Solar_Orbiter_gets_world-first_views_of_the_Sun_s_poles"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

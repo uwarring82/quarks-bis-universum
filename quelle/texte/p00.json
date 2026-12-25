@@ -1,0 +1,103 @@
+{
+ "id": "p00",
+ "text": [
+  {
+   "satz": "Auf der Stufe von einem Meter begegnen wir uns selbst und den Dingen des Alltags.",
+   "quellen": [],
+   "eigen": true
+  },
+  {
+   "satz": "Wie groß Menschen werden, ändert sich: Iranische Männer des Jahrgangs 1996 sind im Mittel rund 16,5 Zentimeter größer als die von 1896, südkoreanische Frauen rund 20 Zentimeter.",
+   "quellen": [
+    {
+     "name": "eLife",
+     "url": "https://europepmc.org/article/PMC/PMC4961475"
+    }
+   ]
+  },
+  {
+   "satz": "Die größten Mittelwerte der letzten hundert Jahre erreichten niederländische Männer, die im letzten Viertel des 20. Jahrhunderts geboren wurden, mit mehr als 182,5 Zentimetern.",
+   "quellen": [
+    {
+     "name": "eLife",
+     "url": "https://europepmc.org/article/PMC/PMC4961475"
+    }
+   ]
+  },
+  {
+   "satz": "In diese Körpergröße passt ein 5 Millimeter großer Schneekristall 365-mal.",
+   "quellen": [
+    {
+     "name": "eLife",
+     "url": "https://europepmc.org/article/PMC/PMC4961475"
+    },
+    {
+     "name": "SnowCrystals.com, Kenneth Libbrecht",
+     "url": "https://www.snowcrystals.com/guide/guide.html"
+    }
+   ]
+  },
+  {
+   "satz": "Zu unserer Umgebung gehören auch Schallwellen, die ein Medium wie die Luft brauchen und sich im leeren Raum nicht ausbreiten.",
+   "quellen": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/ems/02_anatomy/"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "gdvkK_P-9Ig": {
+   "inhalt": [
+    {
+     "satz": "Philip Häusser erklärt mit seinem Saxofon den Doppler-Effekt, der auch durch die Serie „The Big Bang Theory“ bekannt ist.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Erklärung des Effekts ist zeitlos: Kommt eine Schallquelle auf uns zu, werden die Wellen gestaucht und der Ton klingt höher, entfernt sie sich, klingt er tiefer.",
+     "quellen": [
+      {
+       "name": "DLR",
+       "url": "https://www.dlr.de/de/next/schule-und-ausbildung/lernmodule/schall/der-doppler-effekt"
+      }
+     ]
+    }
+   ]
+  },
+  "OfN426C7t2s": {
+   "inhalt": [
+    {
+     "satz": "In einem BBC-Ausschnitt von 1983 erzählt der Physiker Richard Feynman auf Englisch von Denksportaufgaben aus seiner Studienzeit am MIT.",
+     "quellen": []
+    },
+    {
+     "satz": "Warum vertauscht ein Spiegel links und rechts, aber nicht oben und unten? Und was hält einen Zug in der Kurve auf dem Gleis?",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Der Ausschnitt wurde 1983 zum ersten Mal gesendet.",
+     "quellen": [
+      {
+       "name": "BBC Archive",
+       "url": "https://www.youtube.com/watch?v=OfN426C7t2s"
+      }
+     ]
+    },
+    {
+     "satz": "Feynman, Nobelpreisträger für Physik 1965, ist 1988 gestorben.",
+     "quellen": [
+      {
+       "name": "Nobelpreis",
+       "url": "https://www.nobelprize.org/prizes/physics/1965/feynman/facts/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

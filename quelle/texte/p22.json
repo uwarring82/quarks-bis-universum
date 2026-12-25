@@ -1,0 +1,97 @@
+{
+ "id": "p22",
+ "text": [
+  {
+   "satz": "Die Milchstraße gehört mit über 50 anderen Galaxien zur Lokalen Gruppe; die nächste große Nachbarin ist die Andromedagalaxie in rund 2,5 Millionen Lichtjahren Entfernung.",
+   "quellen": [
+    {
+     "name": "NASA Science: Galaxies",
+     "url": "https://science.nasa.gov/universe/galaxies/"
+    },
+    {
+     "name": "NASA Science: Messier 31",
+     "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/"
+    }
+   ]
+  },
+  {
+   "satz": "Galaxien enthalten viel mehr Masse, als man sieht: Die unsichtbare Dunkle Materie verrät sich durch ihre Schwerkraft, ihre Natur ist aber unbekannt.",
+   "quellen": [
+    {
+     "name": "NASA Science: Dark Matter",
+     "url": "https://science.nasa.gov/dark-matter/"
+    }
+   ]
+  },
+  {
+   "satz": "Ob Milchstraße und Andromeda einmal verschmelzen, ist offen: Eine Studie von 2025 gibt dafür in den nächsten 10 Milliarden Jahren etwa eine Chance von 50 Prozent an.",
+   "quellen": [
+    {
+     "name": "NASA Science, Juni 2025: Hubble Casts Doubt on Certainty of Galactic Collision",
+     "url": "https://science.nasa.gov/missions/hubble/apocalypse-when-hubble-casts-doubt-on-certainty-of-galactic-collision/"
+    }
+   ]
+  },
+  {
+   "satz": "Zum Vergleich: Wäre die Milchstraße ein Teller von 27 Zentimetern, läge Andromeda knapp 7 Meter entfernt.",
+   "quellen": [
+    {
+     "name": "NASA Science: Galaxies",
+     "url": "https://science.nasa.gov/universe/galaxies/"
+    },
+    {
+     "name": "NASA Science: Messier 31",
+     "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "1GpPtfhB7s4": {
+   "inhalt": [
+    {
+     "satz": "Harald Lesch erklärt auf Deutsch, warum die Modelle Dunkle Materie brauchen, woraus sie bestehen könnte und dass man sie bisher nicht gefunden hat.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=1GpPtfhB7s4"
+      }
+     ]
+    },
+    {
+     "satz": "Es geht auch um neue Messungen des Observatoriums LHAASO und um die Frage, ob das Standardmodell der Kosmologie (ΛCDM) ins Wanken gerät.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=1GpPtfhB7s4"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Das Video stammt von 2023; auch im Dezember 2025 fand das große Xenon-Experiment LZ in 417 Messtagen keine Spur der gesuchten WIMP-Teilchen bei kleinen Massen.",
+     "quellen": [
+      {
+       "name": "Upload-Datum (YouTube)",
+       "url": "https://www.youtube.com/watch?v=1GpPtfhB7s4"
+      },
+      {
+       "name": "Brown University, LZ-Ergebnisse, Dezember 2025",
+       "url": "https://www.brown.edu/news/2025-12-08/lz-dark-matter"
+      }
+     ]
+    },
+    {
+     "satz": "Im September 2026 meldete LZ ein einzelnes auffälliges Ereignis, das von Dunkler Materie stammen könnte, mit 2,6 Sigma aber weit von einer Entdeckung entfernt ist.",
+     "quellen": [
+      {
+       "name": "Brookhaven National Laboratory, 1. September 2026",
+       "url": "https://www.bnl.gov/newsroom/news.php?a=123133"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

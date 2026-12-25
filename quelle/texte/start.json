@@ -1,0 +1,148 @@
+{
+ "id": "start",
+ "text": [
+  {
+   "satz": "Diese Seite führt in Zehnerschritten durch die Größen der Natur: von den Quarks, die kleiner als etwa 10⁻¹⁸ Meter sind, bis zum beobachtbaren Universum in der Größenordnung von 10²⁷ Metern.",
+   "quellen": [],
+   "eigen": true
+  },
+  {
+   "satz": "Zu vielen Stufen gibt es offizielle Videos und dazu kurze Texte, die sagen, was zu sehen ist und was davon heute noch gilt.",
+   "quellen": [],
+   "eigen": true
+  },
+  {
+   "satz": "Ein zweiter Weg zeigt, wie Menschen seit 1957 versucht haben, diese Größen sichtbar zu machen.",
+   "quellen": [],
+   "eigen": true
+  }
+ ],
+ "videos": {
+  "MgCrtINSQcE": {
+   "inhalt": [
+    {
+     "satz": "„Powers of Ten“ mit deutscher Übersetzung: eine Reise in Zehnerschritten vom Picknick in Chicago ins All und zurück bis in ein Proton.",
+     "quellen": [
+      {
+       "name": "Videotitel (YouTube)",
+       "url": "https://www.youtube.com/watch?v=MgCrtINSQcE"
+      },
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=0fKBhvDjuy0"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Der Film ist von 1977; dass sich das Universum beschleunigt ausdehnt, wurde erst 1998 entdeckt.",
+     "quellen": [
+      {
+       "name": "Nobelpreis, Pressemitteilung 2011",
+       "url": "https://www.nobelprize.org/prizes/physics/2011/press-release/"
+      }
+     ]
+    }
+   ]
+  },
+  "0fKBhvDjuy0": {
+   "inhalt": [
+    {
+     "satz": "Das englische Original beginnt bei einem Picknick am See in Chicago, geht alle zehn Sekunden um den Faktor 10 hinaus und danach in die Hand des Schläfers hinein bis in ein Proton.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=0fKBhvDjuy0"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Methode der Zehnerschritte ist unverändert anschaulich, die Bilder der größten Entfernungen zeigen aber den Kenntnisstand von 1977.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=0fKBhvDjuy0"
+      }
+     ]
+    },
+    {
+     "satz": "Heute liegen weit genauere Karten vor, zum Beispiel seit Dezember 2026 neue Gaia-Daten zur Milchstraße.",
+     "quellen": [
+      {
+       "name": "ESA, Gaia Data Release 4",
+       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+      }
+     ]
+    }
+   ]
+  },
+  "7WhRJV_bAiE": {
+   "inhalt": [
+    {
+     "satz": "Eine Animation des CERN zoomt in ein menschliches Haar: über Haarzellen, Faserstrukturen und Keratin-Moleküle zu Kohlenstoffatomen, Kernen, Protonen, Neutronen und schließlich Quarks.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=7WhRJV_bAiE"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Quarks gelten im Standardmodell weiterhin als Grundbausteine der Materie.",
+     "quellen": [
+      {
+       "name": "CERN: The Standard Model",
+       "url": "https://home.cern/science/physics/standard-model"
+      }
+     ]
+    },
+    {
+     "satz": "Das CERN weist zugleich darauf hin, dass dieses Modell noch unvollständig ist.",
+     "quellen": [
+      {
+       "name": "CERN: The Standard Model",
+       "url": "https://home.cern/science/physics/standard-model"
+      }
+     ]
+    }
+   ]
+  },
+  "hy2cxmHuEAs": {
+   "inhalt": [
+    {
+     "satz": "Die Animation der ESO startet am Planetarium ESO Supernova in Garching, steigt über München und die Erde, verlässt Sonnensystem und Milchstraße und zeigt schließlich unzählige Galaxien.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=hy2cxmHuEAs"
+      },
+      {
+       "name": "ESO: Video eso1813f",
+       "url": "https://www.eso.org/public/videos/eso1813f/"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Das Video wurde im April 2018 veröffentlicht; seither sind deutlich neuere Messungen dazugekommen, etwa die Gaia-Daten vom Dezember 2026.",
+     "quellen": [
+      {
+       "name": "ESO: Video eso1813f",
+       "url": "https://www.eso.org/public/videos/eso1813f/"
+      },
+      {
+       "name": "ESA, Gaia Data Release 4",
+       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

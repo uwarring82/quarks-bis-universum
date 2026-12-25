@@ -1,0 +1,79 @@
+{
+ "id": "p14",
+ "text": [
+  {
+   "satz": "Jenseits des Neptun liegt ab etwa 30 Astronomischen Einheiten der Kuipergürtel mit vielen eisigen Körpern; sein Hauptteil endet bei etwa 50.",
+   "quellen": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/"
+    }
+   ]
+  },
+  {
+   "satz": "Noch viel weiter außen vermuten Forschende die Oortsche Wolke, eine riesige Hülle aus Eiskörpern, aus der manche Kometen kommen.",
+   "quellen": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/"
+    }
+   ]
+  },
+  {
+   "satz": "Ihr Außenrand wird bei 10.000 bis 100.000 Astronomischen Einheiten angenommen, im größeren Fall also rund 1,6 Lichtjahre weit draußen.",
+   "quellen": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/"
+    },
+    {
+     "name": "NASA JPL",
+     "url": "https://ssd.jpl.nasa.gov/astro_par.html"
+    }
+   ]
+  },
+  {
+   "satz": "Voyager 1 braucht laut NASA noch etwa 300 Jahre, um den Innenrand zu erreichen.",
+   "quellen": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "6Sd0nwb6dd4": {
+   "inhalt": [
+    {
+     "satz": "Das knapp einminütige Video fragt, wo das Sonnensystem endet, und nennt drei Antworten.",
+     "quellen": []
+    },
+    {
+     "satz": "Gemessen an den Planeten endet es bei Neptun und dem Kuipergürtel, gemessen am Magnetfeld der Sonne an der Heliosphäre und gemessen an ihrer Schwerkraft an der Oortschen Wolke.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Einteilung gilt weiterhin; die Oortsche Wolke ist aber bisher nur theoretisch erschlossen.",
+     "quellen": [
+      {
+       "name": "NASA",
+       "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/"
+      }
+     ]
+    },
+    {
+     "satz": "Die Grenze der Heliosphäre haben Sonden tatsächlich überquert, Voyager 1 als erste im August 2012.",
+     "quellen": [
+      {
+       "name": "NASA",
+       "url": "https://science.nasa.gov/mission/voyager/voyager-1/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

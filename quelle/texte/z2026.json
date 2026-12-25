@@ -1,0 +1,112 @@
+{
+ "id": "z2026",
+ "text": [
+  {
+   "satz": "2026 beruhen die weitreichendsten Bilder auf Vermessungen: das Himmelsmosaik des Teleskops Euclid und die 3D-Karte des Instruments DESI.",
+   "quellen": [
+    {
+     "name": "ESA, 12. November 2026: Euclid DR1",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe"
+    },
+    {
+     "name": "NSF NOIRLab, 15. April 2026: DESI-Karte",
+     "url": "https://noirlab.edu/public/news/noirlab2610/"
+    }
+   ]
+  },
+  {
+   "satz": "Euclid erfasste in seiner ersten großen Datensammlung mehr als eine Milliarde Objekte, darunter über 900 Millionen Galaxien.",
+   "quellen": [
+    {
+     "name": "ESA, 12. November 2026: Euclid DR1",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe"
+    }
+   ]
+  },
+  {
+   "satz": "DESI hat mehr als 47 Millionen Galaxien und Quasare räumlich vermessen; die Karte dient dazu, die Dunkle Energie über rund 11 Milliarden Jahre zu verfolgen.",
+   "quellen": [
+    {
+     "name": "NSF NOIRLab, 15. April 2026: DESI-Karte",
+     "url": "https://noirlab.edu/public/news/noirlab2610/"
+    }
+   ]
+  },
+  {
+   "satz": "Beide Karten beginnen erst bei Sternen und Galaxien: Die Welt der Atome und Quarks zeigen sie nicht.",
+   "quellen": [
+    {
+     "name": "ESA, 12. November 2026: Euclid DR1",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe"
+    },
+    {
+     "name": "NSF NOIRLab: DESI map flythrough",
+     "url": "https://noirlab.edu/public/videos/noirlab2610d/"
+    }
+   ]
+  },
+  {
+   "satz": "Neu seit 2023 ist auch ein 2025 verstärkter Hinweis aus DESI-Daten, dass sich die Dunkle Energie verändern könnte; als Entdeckung gilt er noch nicht.",
+   "quellen": [
+    {
+     "name": "Fermilab, 19. März 2025: DESI",
+     "url": "https://news.fnal.gov/2025/03/new-desi-results-strengthen-hints-that-dark-energy-may-evolve/"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "72nUP-tkm7s": {
+   "inhalt": [
+    {
+     "satz": "Ein Zoom in das fast 500 Gigapixel große nördliche Himmelsmosaik von Euclid, zusammengesetzt aus 740 Aufnahmen.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=72nUP-tkm7s"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Das Mosaik gehört zur ersten großen Datenveröffentlichung vom November 2026, die Mitte 2027 vollständig sein soll.",
+     "quellen": [
+      {
+       "name": "ESA, 12. November 2026: Euclid DR1",
+       "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe"
+      }
+     ]
+    }
+   ]
+  },
+  "10AmLZT7Prg": {
+   "inhalt": [
+    {
+     "satz": "Ein Flug durch die DESI-Karte, in der jeder Punkt eine Galaxie ist.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=10AmLZT7Prg"
+      },
+      {
+       "name": "NSF NOIRLab: DESI map flythrough",
+       "url": "https://noirlab.edu/public/videos/noirlab2610d/"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die fertige Karte wurde im April 2026 vorgestellt, die Auswertung aller fünf Jahre zur Dunklen Energie wird für 2027 erwartet.",
+     "quellen": [
+      {
+       "name": "NSF NOIRLab, 15. April 2026: DESI-Karte",
+       "url": "https://noirlab.edu/public/news/noirlab2610/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

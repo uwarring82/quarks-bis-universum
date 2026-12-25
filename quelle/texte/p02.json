@@ -1,0 +1,46 @@
+{
+ "id": "p02",
+ "text": [
+  {
+   "satz": "Bei rund hundert Metern begegnen wir großen Bauwerken: Der Turm des Ulmer Münsters ist 161,53 Meter hoch.",
+   "quellen": [
+    {
+     "name": "Ulm/Neu-Ulm Touristik",
+     "url": "https://tourismus.ulm.de/en/discover/ulm-and-neu-ulm/sights/historical-sights/muenster-ulm"
+    }
+   ]
+  },
+  {
+   "satz": "Seit Februar 2026 erreicht der Jesusturm der Sagrada Família in Barcelona 172,5 Meter.",
+   "quellen": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/church/news/2026-02/basilica-sagrada-familia-cross-completed-tower-of-jesus-christ.print.html"
+    }
+   ]
+  },
+  {
+   "satz": "Berge sind noch viel größer: Die Zugspitze, Deutschlands höchster Berg, misst 2962 Meter, also gut 18 Ulmer Münstertürme übereinander.",
+   "quellen": [
+    {
+     "name": "Deutscher Alpenverein",
+     "url": "https://www.alpenverein.de/artikel/sicher-auf-die-zugspitze_d6656f66-4dc5-4e9c-bd6e-ca81704a79f5"
+    },
+    {
+     "name": "Ulm/Neu-Ulm Touristik",
+     "url": "https://tourismus.ulm.de/en/discover/ulm-and-neu-ulm/sights/historical-sights/muenster-ulm"
+    }
+   ]
+  },
+  {
+   "satz": "Die Höhe des Mount Everest gaben Nepal und China 2020 gemeinsam mit 8848,86 Metern an, gestützt auf trigonometrische Messungen und Satellitenortung (GPS).",
+   "quellen": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2020/12/8/mt-everest-nepal-china-announce-revised-height-at-8848-metres"
+    }
+   ]
+  }
+ ],
+ "videos": {}
+}

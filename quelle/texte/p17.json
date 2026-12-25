@@ -1,0 +1,151 @@
+{
+ "id": "p17",
+ "text": [
+  {
+   "satz": "Der nächste Stern nach der Sonne, Proxima Centauri, ist 4,24 Lichtjahre entfernt, rund 40 Billionen Kilometer.",
+   "quellen": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/sun/facts/"
+    },
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/exoplanets/what-is-a-light-year/"
+    }
+   ]
+  },
+  {
+   "satz": "Wäre der Abstand von der Erde zur Sonne 1 Meter, läge Proxima rund 270 Kilometer entfernt.",
+   "quellen": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/sun/facts/"
+    },
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/exoplanets/what-is-a-light-year/"
+    },
+    {
+     "name": "NASA JPL",
+     "url": "https://ssd.jpl.nasa.gov/astro_par.html"
+    }
+   ]
+  },
+  {
+   "satz": "Auch um andere Sterne kreisen Planeten, die Exoplaneten; den ersten bei einem sonnenähnlichen Stern meldeten Michel Mayor und Didier Queloz 1995.",
+   "quellen": [
+    {
+     "name": "Nobelpreis",
+     "url": "https://www.nobelprize.org/prizes/physics/2019/press-release/"
+    }
+   ]
+  },
+  {
+   "satz": "Am 17. Dezember 2026 führte das Exoplanetenarchiv der NASA 6.488 bestätigte Planeten.",
+   "quellen": [
+    {
+     "name": "NASA Exoplanet Archive",
+     "url": "https://exoplanetarchive.ipac.caltech.edu/"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "ok_tCFwah9A": {
+   "inhalt": [
+    {
+     "satz": "Das Video der Max-Planck-Gesellschaft von 2016 berichtet, dass seit 1995 annähernd 2000 Exoplaneten entdeckt wurden.",
+     "quellen": []
+    },
+    {
+     "satz": "Es geht darum, woraus diese Planeten bestehen und was ihre Chemie über lebensfreundliche Bedingungen verraten kann.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Zahl ist überholt: Am 17. Dezember 2026 waren es 6.488 bestätigte Planeten; dazu kommen Tausende Kandidaten, allein 9.595 aus den neuen Daten des Satelliten Gaia.",
+     "quellen": [
+      {
+       "name": "NASA Exoplanet Archive",
+       "url": "https://exoplanetarchive.ipac.caltech.edu/"
+      }
+     ]
+    },
+    {
+     "satz": "Die Untersuchung der Atmosphären ist vorangekommen; 2022 wies das Weltraumteleskop James Webb erstmals eindeutig Kohlendioxid bei einem Exoplaneten nach.",
+     "quellen": [
+      {
+       "name": "NASA",
+       "url": "https://science.nasa.gov/missions/webb/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere/"
+      }
+     ]
+    }
+   ]
+  },
+  "lysJduOqads": {
+   "inhalt": [
+    {
+     "satz": "Die ESO berichtet 2016 über die Kampagne „Pale Red Dot“, die einen Planeten um Proxima Centauri fand: Proxima b in der bewohnbaren Zone.",
+     "quellen": []
+    },
+    {
+     "satz": "Erklärt werden die Überprüfung des Ergebnisses, der Begriff der bewohnbaren Zone und was für und gegen Leben auf dem Planeten spricht.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Proxima b wurde seither mit weiteren Messgeräten bestätigt, und 2025 bestätigte das Team des Instruments NIRPS auch den kleineren Planeten Proxima d.",
+     "quellen": [
+      {
+       "name": "NIRPS-Team (arXiv)",
+       "url": "https://arxiv.org/abs/2507.21751"
+      }
+     ]
+    },
+    {
+     "satz": "Ob es auf Proxima b Leben geben kann, ist offen; laut NASA verringern die enge Umlaufbahn und die Strahlungsausbrüche des Sterns die Chancen.",
+     "quellen": [
+      {
+       "name": "NASA",
+       "url": "https://science.nasa.gov/exoplanets/what-is-a-light-year/"
+      }
+     ]
+    }
+   ]
+  },
+  "Ge8rgEWmFiQ": {
+   "inhalt": [
+    {
+     "satz": "Die Kamerafahrt führt von einem weiten Himmelsausschnitt in das Sternbild Pegasus bis zum Stern 51 Pegasi.",
+     "quellen": []
+    },
+    {
+     "satz": "Um ihn kreist 51 Pegasi b, der erste Exoplanet, der bei einem gewöhnlichen Stern entdeckt wurde.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Entdeckung wurde 2019 mit dem Physik-Nobelpreis gewürdigt.",
+     "quellen": [
+      {
+       "name": "Nobelpreis",
+       "url": "https://www.nobelprize.org/prizes/physics/2019/press-release/"
+      }
+     ]
+    },
+    {
+     "satz": "Der Planet ist rund 50 Lichtjahre entfernt und hat etwa die halbe Masse des Jupiter.",
+     "quellen": [
+      {
+       "name": "ESO",
+       "url": "https://www.eso.org/public/news/eso1517/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "id": "p18",
+ "text": [
+  {
+   "satz": "In Nebeln aus Gas und Staub entstehen neue Sterne, zum Beispiel im Carinanebel am Südhimmel.",
+   "quellen": [
+    {
+     "name": "ESO",
+     "url": "https://www.eso.org/public/news/eso1828/"
+    }
+   ]
+  },
+  {
+   "satz": "Er erstreckt sich über mehr als 300 Lichtjahre, das sind rund 2,8 × 10¹⁸ Meter.",
+   "quellen": [
+    {
+     "name": "ESO",
+     "url": "https://www.eso.org/public/news/eso1828/"
+    },
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/exoplanets/what-is-a-light-year/"
+    }
+   ]
+  },
+  {
+   "satz": "Seine Entfernung wird mit etwa 7500 bis 7600 Lichtjahren angegeben.",
+   "quellen": [
+    {
+     "name": "ESO",
+     "url": "https://www.eso.org/public/news/eso1828/"
+    },
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/missions/webb/nasas-webb-reveals-cosmic-cliffs-glittering-landscape-of-star-birth/"
+    }
+   ]
+  },
+  {
+   "satz": "Teleskope, die Infrarotlicht empfangen, blicken durch den Staub und machen junge Sterne sichtbar.",
+   "quellen": [
+    {
+     "name": "ESO",
+     "url": "https://www.eso.org/public/news/eso1828/"
+    }
+   ]
+  },
+  {
+   "satz": "Die höchsten „Gipfel“ der Staubwände, die das Webb-Teleskop dort aufnahm, ragen etwa 7 Lichtjahre auf, mehr als das 10.000-Fache des Abstands zwischen Sonne und Neptun.",
+   "quellen": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/missions/webb/nasas-webb-reveals-cosmic-cliffs-glittering-landscape-of-star-birth/"
+    },
+    {
+     "name": "NASA Neptune Fact Sheet",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html"
+    },
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/exoplanets/what-is-a-light-year/"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "t1zfaWwqEEs": {
+   "inhalt": [
+    {
+     "satz": "Der halbminütige Schwenk fährt über ein Infrarotbild des James-Webb-Teleskops von der Sternentstehungsregion NGC 3324 im Carinanebel.",
+     "quellen": []
+    },
+    {
+     "satz": "Die „Cosmic Cliffs“ genannte Kante ist der Rand einer riesigen Höhlung im Gas und zeigt zuvor verborgene Orte der Sterngeburt.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Das im Juli 2022 veröffentlichte Bild zeigte erstmals bisher unsichtbare Gebiete der Sternentstehung.",
+     "quellen": [
+      {
+       "name": "NASA",
+       "url": "https://science.nasa.gov/missions/webb/nasas-webb-reveals-cosmic-cliffs-glittering-landscape-of-star-birth/"
+      }
+     ]
+    },
+    {
+     "satz": "Die Höhlung haben die starke Ultraviolettstrahlung und die Sternwinde sehr massereicher junger Sterne in das Gas gegraben.",
+     "quellen": [
+      {
+       "name": "NASA",
+       "url": "https://science.nasa.gov/missions/webb/nasas-webb-reveals-cosmic-cliffs-glittering-landscape-of-star-birth/"
+      }
+     ]
+    }
+   ]
+  },
+  "L7vcwsHGsOY": {
+   "inhalt": [
+    {
+     "satz": "Das kurze ESO-Video zeigt, wie das Teleskop VISTA durch heißes Gas und dunklen Staub in den Carinanebel blickt.",
+     "quellen": []
+    },
+    {
+     "satz": "Sichtbar werden unzählige Sterne, neugeborene ebenso wie solche am Ende ihres Lebens.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Bei der Veröffentlichung 2018 gab die ESO die Entfernung des Nebels mit etwa 7500 Lichtjahren an.",
+     "quellen": [
+      {
+       "name": "ESO",
+       "url": "https://www.eso.org/public/news/eso1828/"
+      }
+     ]
+    },
+    {
+     "satz": "Seit 2022 liefert das James-Webb-Teleskop zusätzlich sehr scharfe Infrarotbilder einzelner Bereiche wie NGC 3324.",
+     "quellen": [
+      {
+       "name": "NASA",
+       "url": "https://science.nasa.gov/missions/webb/nasas-webb-reveals-cosmic-cliffs-glittering-landscape-of-star-birth/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "feynman",
+ "text": [
+  {
+   "satz": "Richard Feynman (1918 bis 1988) war ein amerikanischer theoretischer Physiker und lange Professor am California Institute of Technology.",
+   "quellen": [
+    {
+     "name": "Nobelpreis: Richard P. Feynman, Biografie",
+     "url": "https://www.nobelprize.org/prizes/physics/1965/feynman/biographical/"
+    },
+    {
+     "name": "BBC Archive: Richard Feynman",
+     "url": "https://www.bbc.co.uk/archive/richard-feynman/z6bhd6f"
+    }
+   ]
+  },
+  {
+   "satz": "1965 erhielt er zusammen mit Sin-Itiro Tomonaga und Julian Schwinger den Physik-Nobelpreis für grundlegende Arbeiten zur Quantenelektrodynamik.",
+   "quellen": [
+    {
+     "name": "Nobelpreis Physik 1965",
+     "url": "https://www.nobelprize.org/prizes/physics/1965/summary/"
+    }
+   ]
+  },
+  {
+   "satz": "Er war auch für seine Art zu erklären bekannt; die BBC nennt ihn den „Great Explainer“.",
+   "quellen": [
+    {
+     "name": "BBC Archive: Richard Feynman",
+     "url": "https://www.bbc.co.uk/archive/richard-feynman/z6bhd6f"
+    }
+   ]
+  },
+  {
+   "satz": "1964 hielt er an der Cornell University die Messenger Lectures: sieben Vorträge über das Wesen physikalischer Gesetze, die die BBC filmte.",
+   "quellen": [
+    {
+     "name": "American Institute of Physics, Katalog",
+     "url": "https://history.aip.org/catalog/icos/4459.html"
+    }
+   ]
+  },
+  {
+   "satz": "1979 erklärte er in vier Vorlesungen an der University of Auckland, den Sir Douglas Robb Lectures, die Quantenelektrodynamik ohne Mathematik für ein allgemeines Publikum.",
+   "quellen": [
+    {
+     "name": "American Institute of Physics, Katalog: Robb Lectures 1979",
+     "url": "https://history.aip.org/history/catalog/icos/23994.html"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "OfN426C7t2s": {
+   "inhalt": [
+    {
+     "satz": "Feynman erzählt von scheinbar einfachen Denksportaufgaben aus seiner Studienzeit am MIT: Warum vertauscht ein Spiegel links und rechts, aber nicht oben und unten, und was hält einen Zug in der Kurve auf den Schienen?",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=OfN426C7t2s"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Aufnahme wurde am 29. Juli 1983 erstmals gesendet und gehört zur BBC-Reihe „Fun to Imagine“.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=OfN426C7t2s"
+      }
+     ]
+    },
+    {
+     "satz": "Die Fragen stammen aus der Alltagsphysik und eignen sich noch immer zum Selberdenken.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=OfN426C7t2s"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

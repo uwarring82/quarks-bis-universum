@@ -1,0 +1,120 @@
+{
+ "id": "p12",
+ "text": [
+  {
+   "satz": "Der äußerste Planet Neptun umkreist die Sonne etwa 30-mal so weit entfernt wie die Erde, rund 4,5 Milliarden Kilometer.",
+   "quellen": [
+    {
+     "name": "NASA Neptune Fact Sheet",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html"
+    }
+   ]
+  },
+  {
+   "satz": "Das Sonnenlicht ist bis dorthin gut 4 Stunden unterwegs.",
+   "quellen": [
+    {
+     "name": "NASA Neptune Fact Sheet",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html"
+    },
+    {
+     "name": "NASA JPL",
+     "url": "https://ssd.jpl.nasa.gov/astro_par.html"
+    }
+   ]
+  },
+  {
+   "satz": "Wäre der Abstand von der Erde zur Sonne 1 Meter, läge Neptun etwa 30 Meter entfernt.",
+   "quellen": [
+    {
+     "name": "NASA Neptune Fact Sheet",
+     "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html"
+    }
+   ]
+  },
+  {
+   "satz": "Vieles über die äußeren Planeten und ihre Monde wissen wir von Raumsonden wie den beiden Voyager.",
+   "quellen": [
+    {
+     "name": "NASA",
+     "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "iFMzT9csjwM": {
+   "inhalt": [
+    {
+     "satz": "Das DLR stellt die ESA-Sonde JUICE vor, die am 14. April 2023 gestartet ist und Jupiter mit seinen Eismonden Ganymed, Kallisto und Europa erforschen soll.",
+     "quellen": []
+    },
+    {
+     "satz": "Es geht um die Frage nach möglichem Leben, um den achtjährigen Flug mit Ankunft im Juli 2031, um die spätere Umlaufbahn um Ganymed und um die deutschen Beiträge.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Der Zeitplan steht weiter: Am 28. September 2026 flog JUICE erfolgreich an der Erde vorbei, ein letzter Vorbeiflug folgt im Januar 2029, Ankunft ist 2031.",
+     "quellen": [
+      {
+       "name": "ESA",
+       "url": "https://www.esa.int/articles/about-us/directorates/science/juice/successful-earth-flyby-improves-juice-s-course-to-jupiter"
+      }
+     ]
+    },
+    {
+     "satz": "Die NASA-Sonde Europa Clipper, gestartet im Oktober 2024, soll Jupiter schon im April 2030 erreichen.",
+     "quellen": [
+      {
+       "name": "NASA",
+       "url": "https://science.nasa.gov/mission/europa-clipper/"
+      }
+     ]
+    }
+   ]
+  },
+  "0Ke0s62W4yY": {
+   "inhalt": [
+    {
+     "satz": "Das kurze Video erklärt, dass Voyager 1, gestartet 1977 und seit 2012 im interstellaren Raum, am 18. November 2026 einen Lichttag Abstand zur Erde erreicht.",
+     "quellen": []
+    },
+    {
+     "satz": "Ein Funkbefehl braucht dann 24 Stunden hin, die Antwort 24 Stunden zurück.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Marke wurde am 18. November 2026 erreicht; ein Lichttag sind rund 25,9 Milliarden Kilometer.",
+     "quellen": [
+      {
+       "name": "NASA",
+       "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+      }
+     ]
+    },
+    {
+     "satz": "Um Strom zu sparen, wurde im April 2026 ein weiteres Messgerät abgeschaltet, sodass noch zwei wissenschaftliche Instrumente arbeiteten.",
+     "quellen": [
+      {
+       "name": "NASA",
+       "url": "https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/"
+      }
+     ]
+    },
+    {
+     "satz": "Die im Video genannten 8 Minuten zum Mars sind nur ein Beispielwert: Je nach Stellung der Planeten braucht das Licht 3 bis 22 Minuten.",
+     "quellen": [
+      {
+       "name": "NASA",
+       "url": "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

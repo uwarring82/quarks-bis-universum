@@ -1,0 +1,111 @@
+{
+ "id": "m07",
+ "text": [
+  {
+   "satz": "Viren bestehen aus Erbgut in einer Proteinhülle und können sich nur in Zellen vermehren.",
+   "quellen": [
+    {
+     "name": "National Human Genome Research Institute",
+     "url": "https://www.genome.gov/genetics-glossary/Virus"
+    }
+   ]
+  },
+  {
+   "satz": "Für das Coronavirus SARS-CoV-2 wurde mit Elektronenmikroskopie ein mittlerer Durchmesser von rund 90 Nanometern gemessen, ohne die Stacheln auf der Hülle.",
+   "quellen": [
+    {
+     "name": "Nature Communications",
+     "url": "https://europepmc.org/article/PMC/PMC7676268"
+    }
+   ]
+  },
+  {
+   "satz": "Sichtbares Licht hat Wellenlängen von etwa 380 bis 700 Nanometern.",
+   "quellen": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/ems/09_visiblelight/"
+    }
+   ]
+  },
+  {
+   "satz": "Eine Lichtwelle ist damit rund 4- bis 8-mal so lang, wie die Hülle eines solchen Virus breit ist.",
+   "quellen": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/ems/09_visiblelight/"
+    },
+    {
+     "name": "Nature Communications",
+     "url": "https://europepmc.org/article/PMC/PMC7676268"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "LoVJCx6XXMM": {
+   "inhalt": [
+    {
+     "satz": "Die Animation von HHMI BioInteractive zeigt auf Englisch, wie Coronaviren wie SARS-CoV-2 aufgebaut sind.",
+     "quellen": []
+    },
+    {
+     "satz": "Sie zeigt außerdem, wie diese Viren Menschen infizieren und sich in Zellen vermehren.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Das Video stammt aus dem ersten Pandemiejahr 2020.",
+     "quellen": [
+      {
+       "name": "HHMI BioInteractive",
+       "url": "https://www.youtube.com/watch?v=LoVJCx6XXMM"
+      }
+     ]
+    },
+    {
+     "satz": "Seit Mai 2023 gilt COVID-19 laut WHO nicht mehr als gesundheitliche Notlage von internationaler Tragweite, sondern als anhaltendes Gesundheitsproblem.",
+     "quellen": [
+      {
+       "name": "WHO",
+       "url": "https://www.who.int/news/item/05-05-2023-statement-on-the-fifteenth-meeting-of-the-international-health-regulations-(2005)-emergency-committee-regarding-the-coronavirus-disease-(covid-19)-pandemic"
+      }
+     ]
+    }
+   ]
+  },
+  "A9tKncAdlHQ": {
+   "inhalt": [
+    {
+     "satz": "Der Physiker Jim Al-Khalili erklärt an der Royal Institution auf Englisch das Doppelspaltexperiment.",
+     "quellen": []
+    },
+    {
+     "satz": "Es zeigt, dass Materie und Energie sich wie Wellen und wie Teilchen verhalten können, und wirft die Frage nach der Rolle der Beobachtung auf.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Der Welle-Teilchen-Charakter der Materie wird an immer größeren Objekten geprüft.",
+     "quellen": [
+      {
+       "name": "Universität Wien",
+       "url": "https://www.univie.ac.at/en/news/detail/metal-clumps-in-quantum-state-vienna-research-team-breaks-records"
+      }
+     ]
+    },
+    {
+     "satz": "Anfang 2026 meldete ein Team aus Wien und Duisburg-Essen Quanteninterferenz mit Natrium-Nanoteilchen von etwa 8 Nanometern Durchmesser und mehr als 170.000 atomaren Masseneinheiten.",
+     "quellen": [
+      {
+       "name": "Universität Wien",
+       "url": "https://www.univie.ac.at/en/news/detail/metal-clumps-in-quantum-state-vienna-research-team-breaks-records"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "z2023",
+ "text": [
+  {
+   "satz": "2023 brachte das American Museum of Natural History „The Known Universe“ als 360-Grad-Video neu heraus, gerechnet mit der freien Software OpenSpace.",
+   "quellen": [
+    {
+     "name": "Videobeschreibung (YouTube)",
+     "url": "https://www.youtube.com/watch?v=N79TowJOHHE"
+    }
+   ]
+  },
+  {
+   "satz": "Wieder geht es vom Himalaya bis zum Nachleuchten des Urknalls, und jeder gezeigte Planet, Stern und Quasar beruht auf Messdaten.",
+   "quellen": [
+    {
+     "name": "Videobeschreibung (YouTube)",
+     "url": "https://www.youtube.com/watch?v=N79TowJOHHE"
+    }
+   ]
+  },
+  {
+   "satz": "Zwischen der ersten und der neuen Fassung wurde 2012 am CERN das Higgs-Boson entdeckt.",
+   "quellen": [
+    {
+     "name": "CERN: The Higgs boson",
+     "url": "https://home.cern/science/physics/higgs-boson"
+    }
+   ]
+  },
+  {
+   "satz": "2015 wies LIGO erstmals Gravitationswellen nach.",
+   "quellen": [
+    {
+     "name": "LIGO, 11. Februar 2016",
+     "url": "https://www.ligo.caltech.edu/news/ligo20160211"
+    }
+   ]
+  },
+  {
+   "satz": "2022 veröffentlichte das Weltraumteleskop James Webb seine ersten wissenschaftlichen Bilder.",
+   "quellen": [
+    {
+     "name": "NASA Science: Webb",
+     "url": "https://science.nasa.gov/mission/webb/"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "N79TowJOHHE": {
+   "inhalt": [
+    {
+     "satz": "Ein 360-Grad-Flug, bei dem man sich selbst umsehen kann, vom Himalaya an der Milchstraße vorbei bis zum Nachleuchten des Urknalls.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=N79TowJOHHE"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Fassung ist von 2023; seitdem sind neue große Kartierungen erschienen, etwa die fertige DESI-Karte im April 2026.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=N79TowJOHHE"
+      },
+      {
+       "name": "NSF NOIRLab, 15. April 2026: DESI-Karte",
+       "url": "https://noirlab.edu/public/news/noirlab2610/"
+      }
+     ]
+    },
+    {
+     "satz": "Auch Euclid hat im November 2026 seine erste große Datensammlung veröffentlicht.",
+     "quellen": [
+      {
+       "name": "ESA, 12. November 2026: Euclid DR1",
+       "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

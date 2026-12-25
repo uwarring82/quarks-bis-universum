@@ -1,0 +1,4 @@
+{
+  "satz": "Beispielsatz für den Offline-Test: <script>alert('Test')</script> & Physik.",
+  "quellen": [{"name": "Testquelle <Institut>", "url": "https://example.org/physik?a=1&b=2"}]
+}

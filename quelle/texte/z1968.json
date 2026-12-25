@@ -1,0 +1,96 @@
+{
+ "id": "z1968",
+ "text": [
+  {
+   "satz": "1968 entstanden zwei Filme nach der Idee des Zooms: „Cosmic Zoom“ vom National Film Board of Canada, gezeichnet von Eva Szasz, und „A Rough Sketch“, ein Probefilm von Charles und Ray Eames.",
+   "quellen": [
+    {
+     "name": "National Film Board of Canada: Cosmic Zoom",
+     "url": "https://www.nfb.ca/film/cosmic_zoom/"
+    },
+    {
+     "name": "Videobeschreibung (YouTube)",
+     "url": "https://www.youtube.com/watch?v=VgfwCrKe_Fk"
+    },
+    {
+     "name": "Cabinet Magazine, Ausgabe 44: Adventure on the Vertical",
+     "url": "https://www.cabinetmagazine.org/issues/44/dorrian.php"
+    }
+   ]
+  },
+  {
+   "satz": "„Cosmic Zoom“ kommt ohne Worte aus und führt vom fernsten vorstellbaren Punkt des Universums bis zu einem Atom einer lebenden menschlichen Zelle.",
+   "quellen": [
+    {
+     "name": "National Film Board of Canada: Cosmic Zoom",
+     "url": "https://www.nfb.ca/film/cosmic_zoom/"
+    }
+   ]
+  },
+  {
+   "satz": "„A Rough Sketch“ fliegt erst hinaus ins All und dann hinein zu Zellen, Molekülen und Atomen, mit eingeblendeten Zeitanzeigen wie auf einem Armaturenbrett.",
+   "quellen": [
+    {
+     "name": "Cabinet Magazine, Ausgabe 44: Adventure on the Vertical",
+     "url": "https://www.cabinetmagazine.org/issues/44/dorrian.php"
+    }
+   ]
+  },
+  {
+   "satz": "Seit Boekes Buch war die Idee der Quarks dazugekommen (1964), und Ende der 1960er Jahre fanden Experimente am SLAC eine innere Struktur von Proton und Neutron.",
+   "quellen": [
+    {
+     "name": "Nobelpreis, Pressemitteilung 1990",
+     "url": "https://www.nobelprize.org/prizes/physics/1990/press-release/"
+    },
+    {
+     "name": "US-Energieministerium",
+     "url": "https://www.energy.gov/science/doe-explainsquarks-and-gluons"
+    }
+   ]
+  },
+  {
+   "satz": "1964 wurde außerdem die kosmische Hintergrundstrahlung entdeckt, das Nachleuchten aus der Frühzeit des Universums.",
+   "quellen": [
+    {
+     "name": "ESA: Planck and the cosmic microwave background",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_and_the_cosmic_microwave_background"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "VgfwCrKe_Fk": {
+   "inhalt": [
+    {
+     "satz": "Ein gezeichneter Zoom ohne Worte führt bis zum fernsten vorstellbaren Punkt des Universums und dann zum kleinsten Teilchen, einem Atom einer lebenden menschlichen Zelle.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=VgfwCrKe_Fk"
+      },
+      {
+       "name": "National Film Board of Canada: Cosmic Zoom",
+       "url": "https://www.nfb.ca/film/cosmic_zoom/"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Filmbeschreibung nennt das Atom das kleinste Teilchen des Seins; heute wissen wir, dass Protonen und Neutronen im Atomkern aus Quarks und Gluonen bestehen.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=VgfwCrKe_Fk"
+      },
+      {
+       "name": "Nobelpreis, Pressemitteilung 1990",
+       "url": "https://www.nobelprize.org/prizes/physics/1990/press-release/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

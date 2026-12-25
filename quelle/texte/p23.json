@@ -1,0 +1,102 @@
+{
+ "id": "p23",
+ "text": [
+  {
+   "satz": "Galaxienhaufen sind durch die Schwerkraft gebundene Ansammlungen von Hunderten bis Tausenden Galaxien, dazu heißes Gas und viel Dunkle Materie.",
+   "quellen": [
+    {
+     "name": "NASA Science: Large Scale Structures",
+     "url": "https://science.nasa.gov/universe/galaxies/large-scale-structures"
+    }
+   ]
+  },
+  {
+   "satz": "Der Coma-Haufen zum Beispiel hat mehr als 1.000 Galaxien und erstreckt sich über mehr als 20 Millionen Lichtjahre.",
+   "quellen": [
+    {
+     "name": "NASA Science: Large Scale Structures",
+     "url": "https://science.nasa.gov/universe/galaxies/large-scale-structures"
+    }
+   ]
+  },
+  {
+   "satz": "Schon 1933 fiel Fritz Zwicky auf, dass sich die Galaxien dort zu schnell bewegen, um allein von der sichtbaren Materie zusammengehalten zu werden.",
+   "quellen": [
+    {
+     "name": "NASA Science: Dark Matter",
+     "url": "https://science.nasa.gov/dark-matter/"
+    }
+   ]
+  },
+  {
+   "satz": "Auch die Temperatur und Verteilung des heißen Gases zeigen, dass viel mehr Masse vorhanden sein muss, als Galaxien und Gas hergeben.",
+   "quellen": [
+    {
+     "name": "NASA Goddard, Imagine the Universe: Dark Matter",
+     "url": "https://imagine.gsfc.nasa.gov/science/objects/dark_matter1.html"
+    }
+   ]
+  },
+  {
+   "satz": "Zum Vergleich: Wäre die Milchstraße ein Teller von 27 Zentimetern, wäre der Coma-Haufen rund 54 Meter breit.",
+   "quellen": [
+    {
+     "name": "NASA Science: Large Scale Structures",
+     "url": "https://science.nasa.gov/universe/galaxies/large-scale-structures"
+    },
+    {
+     "name": "NASA Science: Galaxies",
+     "url": "https://science.nasa.gov/universe/galaxies/"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "FJmMnUuhpC8": {
+   "inhalt": [
+    {
+     "satz": "Gezeigt wird eines der ersten Bilder des Weltraumteleskops Nancy Grace Roman: der Galaxienhaufen Abell 3128 mit einigen Hundert Mitgliedern, rund 800 Millionen Lichtjahre entfernt.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=FJmMnUuhpC8"
+      },
+      {
+       "name": "NASA Science, 7. Dezember 2026: Roman und Abell 3128",
+       "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/"
+      }
+     ]
+    },
+    {
+     "satz": "Im Bild liegen auch Vordergrundsterne und unzählige weitere Galaxien, und zu den Aufnahmen gehören Spektren, also in Farben zerlegtes Licht.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=FJmMnUuhpC8"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die NASA hat das Bild am 7. Dezember 2026 veröffentlicht.",
+     "quellen": [
+      {
+       "name": "NASA Science, 7. Dezember 2026: Roman und Abell 3128",
+       "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/"
+      }
+     ]
+    },
+    {
+     "satz": "Zu sehen ist unter anderem eine Gravitationslinse, bei der die Schwerkraft einer Galaxie das Licht einer noch ferneren zu einem Bogen verzerrt; solche Linsen helfen, die Verteilung der Masse zu vermessen.",
+     "quellen": [
+      {
+       "name": "NASA Science, 7. Dezember 2026: Roman und Abell 3128",
+       "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

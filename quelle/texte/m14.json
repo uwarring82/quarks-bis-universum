@@ -1,0 +1,107 @@
+{
+ "id": "m14",
+ "text": [
+  {
+   "satz": "Im Zentrum jedes Atoms sitzt der Atomkern aus positiv geladenen Protonen und neutralen Neutronen, die von der starken Kraft zusammengehalten werden.",
+   "quellen": [
+    {
+     "name": "US-Energieministerium",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei"
+    }
+   ]
+  },
+  {
+   "satz": "Ernest Rutherford entdeckte ihn 1911.",
+   "quellen": [
+    {
+     "name": "US-Energieministerium",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei"
+    }
+   ]
+  },
+  {
+   "satz": "Der Kern enthält mehr als 99,9 Prozent der Masse des Atoms, nimmt aber weniger als ein Zehnbillionstel seines Volumens ein.",
+   "quellen": [
+    {
+     "name": "US-Energieministerium",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei"
+    }
+   ]
+  },
+  {
+   "satz": "Würde man den Mond so dicht zusammenpressen wie Kernmaterie, passte er in das Yankee-Stadion in New York.",
+   "quellen": [
+    {
+     "name": "US-Energieministerium",
+     "url": "https://www.energy.gov/science/doe-explainsnuclei"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "MAoOJp-tod4": {
+   "inhalt": [
+    {
+     "satz": "Harald Lesch fragt, wie groß der Kern eines Heliumatoms wäre, wenn das Atom ein Fußballstadion wäre und die Elektronen auf den obersten Rängen kreisten.",
+     "quellen": []
+    },
+    {
+     "satz": "Dazu erklärt er das Experiment von Rutherford.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Heute beschreibt man die Hülle nicht mit Kreisbahnen, sondern als Wolke um den Kern.",
+     "quellen": [
+      {
+       "name": "US-Energieministerium",
+       "url": "https://www.energy.gov/science/doe-explainsnuclei"
+      }
+     ]
+    },
+    {
+     "satz": "Die Größe des Heliumkerns ist inzwischen sehr genau bekannt: Sein Ladungsradius beträgt 1,6785 Femtometer.",
+     "quellen": [
+      {
+       "name": "NIST, CODATA",
+       "url": "https://physics.nist.gov/cgi-bin/cuu/Value?ral"
+      }
+     ]
+    }
+   ]
+  },
+  "rzq5J_5TZSQ": {
+   "inhalt": [
+    {
+     "satz": "Eine animierte Reise in den Atomkern zeigt, was Messdaten der Kernphysik darüber verraten, wie Quarks und Gluonen Protonen und Neutronen und diese den Kern aufbauen.",
+     "quellen": []
+    },
+    {
+     "satz": "Der Einstieg führt von der Atomidee des Demokrit vor fast 2500 Jahren zur heutigen Forschung.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Das Ende 2024 veröffentlichte Video gehört zu einer Reihe, deren spätere Folge zum Spin auf offene Fragen und künftige große Beschleuniger eingeht.",
+     "quellen": [
+      {
+       "name": "Jefferson Lab",
+       "url": "https://www.jlab.org/physics/visualizingthequantumworld"
+      }
+     ]
+    },
+    {
+     "satz": "Ein solcher Beschleuniger ist der geplante Elektron-Ionen-Collider in Brookhaven, der dreidimensionale Aufnahmen vom Inneren der Protonen und Kerne machen soll.",
+     "quellen": [
+      {
+       "name": "Brookhaven National Laboratory",
+       "url": "https://www.bnl.gov/eic/science.php"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

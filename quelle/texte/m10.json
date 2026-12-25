@@ -1,0 +1,143 @@
+{
+ "id": "m10",
+ "text": [
+  {
+   "satz": "Aus Atomkern und Elektronenhülle entsteht das Atom; die Zahl der Protonen im Kern legt fest, um welches Element es sich handelt.",
+   "quellen": [
+    {
+     "name": "US-Energieministerium",
+     "url": "https://www.energy.gov/science/doe-explainsisotopes"
+    }
+   ]
+  },
+  {
+   "satz": "Mit dem Rastertunnelmikroskop, für das es 1986 einen Nobelpreis gab, tastet eine Spitze, die in einem einzelnen Atom endet, Oberflächen ab.",
+   "quellen": [
+    {
+     "name": "Nobelpreis",
+     "url": "https://www.nobelprize.org/prizes/physics/1986/summary/"
+    },
+    {
+     "name": "Nobelpreis, Pressemitteilung 1986",
+     "url": "https://www.nobelprize.org/prizes/physics/1986/press-release/"
+    }
+   ]
+  },
+  {
+   "satz": "Forschende von IBM haben damit auch einzelne Moleküle verschoben und daraus einen Film gemacht.",
+   "quellen": [
+    {
+     "name": "Guinness World Records",
+     "url": "https://www.guinnessworldrecords.com/world-records/smallest-stop-motion-film"
+    }
+   ]
+  },
+  {
+   "satz": "Reiht man Wasserstoffatome mit dem doppelten Bohrschen Radius aneinander, kommen auf 1 Millimeter rund 9 Millionen.",
+   "quellen": [
+    {
+     "name": "NIST, CODATA",
+     "url": "https://physics.nist.gov/cgi-bin/cuu/Value?bohrrada0"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "oSCX78-8-q0": {
+   "inhalt": [
+    {
+     "satz": "Der kurze Trickfilm „A Boy and His Atom“ von IBM besteht aus einzelnen Molekülen: Forschende haben Kohlenmonoxid-Moleküle mit einem Rastertunnelmikroskop verschoben.",
+     "quellen": []
+    },
+    {
+     "satz": "Zu sehen ist er erst bei 100-millionenfacher Vergrößerung.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Guinness führt den 2013 entstandenen Film als kleinsten Stop-Motion-Film.",
+     "quellen": [
+      {
+       "name": "Guinness World Records",
+       "url": "https://www.guinnessworldrecords.com/world-records/smallest-stop-motion-film"
+      }
+     ]
+    },
+    {
+     "satz": "Das im Begleittext genannte Forschungsziel, Daten in Atomen zu speichern, wurde weiter verfolgt: 2017 erschien in „Nature“ eine Studie über das Schreiben und Lesen von Magneten aus einzelnen Atomen.",
+     "quellen": [
+      {
+       "name": "Nature",
+       "url": "https://doi.org/10.1038/nature21371"
+      }
+     ]
+    }
+   ]
+  },
+  "i9HgolTQlrE": {
+   "inhalt": [
+    {
+     "satz": "Harald Lesch fragt, was man findet, wenn man einen Kuchen immer weiter zerteilt, über die Krümel und auch über die Atome hinaus.",
+     "quellen": []
+    },
+    {
+     "satz": "Die heutige Antwort der Physik passe erstaunlich gut zu Ideen, die schon 2000 Jahre alt sind.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Der Titel zielt auf einen Befund, der weiter gilt: Die Masse der Materie stammt großenteils aus der Energie der Wechselwirkung zwischen fast masselosen Quarks und masselosen Gluonen.",
+     "quellen": [
+      {
+       "name": "Brookhaven National Laboratory",
+       "url": "https://www.bnl.gov/eic/science.php"
+      }
+     ]
+    },
+    {
+     "satz": "Die kleine Eigenmasse der Quarks und Elektronen entsteht durch das Higgs-Feld.",
+     "quellen": [
+      {
+       "name": "CERN",
+       "url": "https://home.cern/science/physics/higgs-boson"
+      }
+     ]
+    }
+   ]
+  },
+  "cWf1OUVUObw": {
+   "inhalt": [
+    {
+     "satz": "Erster Teil einer dreiteiligen Reihe mit Harald Lesch zur Quantenphysik.",
+     "quellen": []
+    },
+    {
+     "satz": "Es geht darum, wie die Welt im Kleinsten funktioniert und weshalb man die Quantenmechanik braucht, um sie zu beschreiben.",
+     "quellen": []
+    }
+   ],
+   "heute": [
+    {
+     "satz": "2025 gab es den Physik-Nobelpreis für den Nachweis von Tunneln und Energiestufen in einem elektrischen Stromkreis, also für Quanteneffekte in einem vergleichsweise großen System.",
+     "quellen": [
+      {
+       "name": "Nobelpreis",
+       "url": "https://www.nobelprize.org/prizes/physics/2025/summary/"
+      }
+     ]
+    },
+    {
+     "satz": "Anfang 2026 berichtete ein Team aus Wien und Duisburg-Essen, dass selbst Natriumklumpen aus Tausenden Atomen Quanteninterferenz zeigen.",
+     "quellen": [
+      {
+       "name": "Universität Wien",
+       "url": "https://www.univie.ac.at/en/news/detail/metal-clumps-in-quantum-state-vienna-research-team-breaks-records"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

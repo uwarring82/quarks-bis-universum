@@ -1,0 +1,144 @@
+{
+ "id": "p20",
+ "text": [
+  {
+   "satz": "Im Zentrum der Milchstraße, rund 27.000 Lichtjahre von uns entfernt, sitzt ein Schwarzes Loch namens Sagittarius A* mit etwa vier Millionen Sonnenmassen.",
+   "quellen": [
+    {
+     "name": "ESO, Pressemitteilung eso2208",
+     "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
+    }
+   ]
+  },
+  {
+   "satz": "Entdeckt hat man die große Masse durch Sterne, die man über viele Jahre auf ihren Bahnen um dieses unsichtbare Objekt verfolgt hat.",
+   "quellen": [
+    {
+     "name": "Nobelpreis, Pressemitteilung 2020",
+     "url": "https://www.nobelprize.org/prizes/physics/2020/press-release/"
+    }
+   ]
+  },
+  {
+   "satz": "Dafür erhielten Reinhard Genzel und Andrea Ghez 2020 eine Hälfte des Physik-Nobelpreises, die andere ging an Roger Penrose.",
+   "quellen": [
+    {
+     "name": "Nobelpreis, Pressemitteilung 2020",
+     "url": "https://www.nobelprize.org/prizes/physics/2020/press-release/"
+    }
+   ]
+  },
+  {
+   "satz": "2022 zeigte das Event Horizon Telescope, ein Verbund von Radioteleskopen, das erste Bild von Sagittarius A*: einen dunklen Schatten, umgeben von einem hellen Ring.",
+   "quellen": [
+    {
+     "name": "ESO, Pressemitteilung eso2208",
+     "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
+    }
+   ]
+  },
+  {
+   "satz": "Zum Vergleich: Wäre die Strecke von der Erde zur Sonne (rund 150 Millionen Kilometer) nur 1 Zentimeter lang, läge das Zentrum der Milchstraße etwa 17.000 Kilometer entfernt.",
+   "quellen": [
+    {
+     "name": "ESO, Pressemitteilung eso2208",
+     "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
+    },
+    {
+     "name": "ESO, Pressemitteilung eso2006",
+     "url": "https://www.eso.org/public/news/eso2006/"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "Zml0dZCjaFw": {
+   "inhalt": [
+    {
+     "satz": "Eine Kamerafahrt führt vom breiten Blick auf die Milchstraße durch dichte Gas- und Staubwolken zu den Sternen nahe dem Zentrum und schließlich zum Bild von Sagittarius A*.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=Zml0dZCjaFw"
+      }
+     ]
+    },
+    {
+     "satz": "Dafür wurden Aufnahmen verschiedener Teleskope zusammengesetzt, vom sichtbaren Licht über Infrarot bis zu Radiowellen.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=Zml0dZCjaFw"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Das Zielbild wurde 2022 veröffentlicht und zeigt den Schatten des Schwarzen Lochs mit seinem Leuchtring.",
+     "quellen": [
+      {
+       "name": "ESO, Pressemitteilung eso2208",
+       "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
+      }
+     ]
+    },
+    {
+     "satz": "Seit August 2026 kennt man außerdem den Stern S301, der das Zentrum in nur 8,7 Jahren umrundet und mit dessen Bahn man die Drehung des Schwarzen Lochs messen will.",
+     "quellen": [
+      {
+       "name": "ESO, Pressemitteilung eso2612",
+       "url": "https://www.eso.org/public/news/eso2612/"
+      }
+     ]
+    }
+   ]
+  },
+  "brIDRYQGbrQ": {
+   "inhalt": [
+    {
+     "satz": "Harald Lesch erklärt auf Deutsch, wie man ein Schwarzes Loch erkennen kann, obwohl man es selbst nicht sieht: durch die Bahnen der Sterne im Zentrum der Milchstraße, die die Gruppen um Genzel und Ghez vermessen haben.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=brIDRYQGbrQ"
+      }
+     ]
+    },
+    {
+     "satz": "Das Video fragt auch, ob es sich statt eines Schwarzen Lochs um etwas anderes handeln könnte, etwa um Dunkle Materie.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=brIDRYQGbrQ"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Das Video erschien im April 2022, kurz bevor am 12. Mai 2022 das erste Bild von Sagittarius A* veröffentlicht wurde; die Größe des Rings passte gut zu Einsteins Allgemeiner Relativitätstheorie.",
+     "quellen": [
+      {
+       "name": "Upload-Datum (YouTube)",
+       "url": "https://www.youtube.com/watch?v=brIDRYQGbrQ"
+      },
+      {
+       "name": "ESO, Pressemitteilung eso2208",
+       "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
+      }
+     ]
+    },
+    {
+     "satz": "2026 wurde zudem der Stern S301 gemeldet, dessen enge Bahn in den nächsten zehn Jahren eine direkte Messung der Drehung des Schwarzen Lochs erlauben soll.",
+     "quellen": [
+      {
+       "name": "ESO, Pressemitteilung eso2612",
+       "url": "https://www.eso.org/public/news/eso2612/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

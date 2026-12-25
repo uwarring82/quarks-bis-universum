@@ -1,0 +1,143 @@
+{
+ "id": "p27",
+ "text": [
+  {
+   "satz": "Das beobachtbare Universum ist der Teil des Alls, aus dem uns seit dem Anfang Licht erreichen konnte; das Universum als Ganzes kann größer sein.",
+   "quellen": [
+    {
+     "name": "Davis und Lineweaver 2004, Expanding Confusion (arXiv)",
+     "url": "https://arxiv.org/pdf/astro-ph/0310808"
+    }
+   ]
+  },
+  {
+   "satz": "Seine Grenze liegt heute rund 46 Milliarden Lichtjahre entfernt, obwohl das Universum nur knapp 14 Milliarden Jahre alt ist, weil sich der Raum währenddessen ausgedehnt hat.",
+   "quellen": [
+    {
+     "name": "Davis und Lineweaver 2004, Expanding Confusion (arXiv)",
+     "url": "https://arxiv.org/pdf/astro-ph/0310808"
+    },
+    {
+     "name": "ESA, 21. März 2013: Planck",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe"
+    }
+   ]
+  },
+  {
+   "satz": "Das älteste Licht, das wir sehen, ist die kosmische Hintergrundstrahlung: Es wurde frei, als das Universum etwa 380.000 Jahre alt war.",
+   "quellen": [
+    {
+     "name": "ESA, 21. März 2013: Planck",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe"
+    }
+   ]
+  },
+  {
+   "satz": "Zum Vergleich: Wäre die Milchstraße ein Teller von 27 Zentimetern, hätte das beobachtbare Universum einen Durchmesser von rund 250 Kilometern.",
+   "quellen": [
+    {
+     "name": "Davis und Lineweaver 2004, Expanding Confusion (arXiv)",
+     "url": "https://arxiv.org/pdf/astro-ph/0310808"
+    },
+    {
+     "name": "NASA Science: Galaxies",
+     "url": "https://science.nasa.gov/universe/galaxies/"
+    }
+   ]
+  }
+ ],
+ "videos": {
+  "M2CWaLU6eMI": {
+   "inhalt": [
+    {
+     "satz": "Die ESA stellt die 2013 veröffentlichte Karte der kosmischen Hintergrundstrahlung vor, aufgenommen vom Weltraumteleskop Planck.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=M2CWaLU6eMI"
+      },
+      {
+       "name": "ESA, 21. März 2013: Planck",
+       "url": "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe"
+      }
+     ]
+    },
+    {
+     "satz": "Die Karte zeigt auch Auffälligkeiten, die das bisherige Verständnis des Universums herausfordern.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=M2CWaLU6eMI"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Das Video zeigt den Stand von 2013 nach den ersten 15,5 Monaten Daten; das Standardmodell der Kosmologie passte damals sehr gut, einige Auffälligkeiten blieben offen.",
+     "quellen": [
+      {
+       "name": "ESA, 21. März 2013: Planck",
+       "url": "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_reveals_an_almost_perfect_Universe"
+      }
+     ]
+    },
+    {
+     "satz": "2025 legte das Atacama Cosmology Telescope noch schärfere Karten vor, die das Standardmodell stützen und mehrere Alternativen ausschließen.",
+     "quellen": [
+      {
+       "name": "Simons Foundation, 18. März 2025: ACT",
+       "url": "https://www.simonsfoundation.org/2025/03/18/atacama-cosmology-telescope-publishes-final-major-data-release/"
+      }
+     ]
+    }
+   ]
+  },
+  "WaHs0mzd5N0": {
+   "inhalt": [
+    {
+     "satz": "Harald Lesch erklärt auf Deutsch, wie weit wir ins Universum blicken können und was ein Horizont ist.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=WaHs0mzd5N0"
+      }
+     ]
+    },
+    {
+     "satz": "Die Kapitel behandeln das beobachtbare Universum, Teilchenhorizont, Hubble-Radius, Ereignishorizont und das gesamte Universum.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=WaHs0mzd5N0"
+      }
+     ]
+    }
+   ],
+   "heute": [
+    {
+     "satz": "Die Unterscheidung dieser Horizonte, für die die Videobeschreibung eine Fachveröffentlichung von Davis und Lineweaver nennt, gehört zum kosmologischen Standardmodell.",
+     "quellen": [
+      {
+       "name": "Videobeschreibung (YouTube)",
+       "url": "https://www.youtube.com/watch?v=WaHs0mzd5N0"
+      },
+      {
+       "name": "Davis und Lineweaver 2004, Expanding Confusion (arXiv)",
+       "url": "https://arxiv.org/pdf/astro-ph/0310808"
+      }
+     ]
+    },
+    {
+     "satz": "Dieses Standardmodell hat 2025 auch die Prüfung durch neue Messungen der Hintergrundstrahlung gut bestanden.",
+     "quellen": [
+      {
+       "name": "Simons Foundation, 18. März 2025: ACT",
+       "url": "https://www.simonsfoundation.org/2025/03/18/atacama-cosmology-telescope-publishes-final-major-data-release/"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
