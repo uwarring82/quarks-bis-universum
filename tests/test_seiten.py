@@ -2,6 +2,7 @@ import contextlib
 import colorsys
 import io
 import json
+import re
 from html.parser import HTMLParser
 from pathlib import Path
 import shutil
@@ -72,7 +73,17 @@ class SiteTests(unittest.TestCase):
             self.assertNotIn('<script>alert', content)
             if name not in ('ueber.html', 'skalen.html'): self.assertIn('&lt;script&gt;', content)
             for forbidden in ('<iframe', 'i.ytimg.com', 'style='): self.assertNotIn(forbidden, content)
-            self.assertTrue(any(t=='meta' and a.get('content')==s.CSP for t,a in doc.tags))
+            csp = [a['content'] for t,a in doc.tags if t=='meta' and a.get('http-equiv')=='Content-Security-Policy']
+            self.assertEqual(csp, ["default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'"])
+            levels = [int(t[1]) for t,a in doc.tags if re.fullmatch('h[1-6]', t)]
+            self.assertEqual((levels[0], levels.count(1)), (1, 1), name)
+            self.assertTrue(all(b <= a+1 for a,b in zip(levels, levels[1:])), (name, levels))
+            ids = [a['id'] for t,a in doc.tags if 'id' in a]
+            self.assertEqual(len(ids), len(set(ids)), name)
+            for tag, attrs in doc.tags:
+                for key in ('aria-labelledby', 'aria-describedby'):
+                    for ref in attrs.get(key, '').split(): self.assertIn(ref, ids)
+                if attrs.get('class') == 'load-video': self.assertIn('hinweis-', attrs['aria-describedby'])
             for tag, attrs in doc.tags:
                 if 'src' in attrs: self.assertFalse(urlsplit(attrs['src']).netloc)
                 if tag == 'script': self.assertIn('src', attrs)
@@ -87,6 +98,27 @@ class SiteTests(unittest.TestCase):
                     self.assertTrue((docs/target).exists(), (name,target))
                     if url.fragment:
                         self.assertIn(unquote(url.fragment), [a.get('id') for t,a in pages[target].tags])
+
+    def test_published_pages_match_real_texts(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            shutil.copytree(ROOT/'quelle', root/'quelle')
+            with contextlib.redirect_stdout(io.StringIO()): s.build(root, True)
+            built = {p.name:p.read_bytes() for p in (root/'docs').glob('*.html')}
+            published = {p.name:p.read_bytes() for p in (ROOT/'docs').glob('*.html')}
+            self.assertEqual(built.keys(), published.keys())
+            for name in built: self.assertEqual(built[name], published[name], f'{name} ist nicht neu gebaut')
+            self.assertNotIn(b'Text folgt.', b''.join(built.values()))
+
+    def test_duplicate_ids_and_exponents(self):
+        for change in (lambda a: a['skalen'][1].update(id=a['skalen'][0]['id']), lambda a: a['skalen'][1].update(exponent=a['skalen'][0]['exponent']), lambda a: a['skalen'].reverse()):
+            data = json.loads(json.dumps(self.a)); change(data)
+            (self.root/'quelle/aufbau.json').write_text(json.dumps(data))
+            with self.assertRaises(ValueError): self.build(False)
+
+    def test_blocked_host_with_dot(self):
+        for url in ('https://br.de./', 'https://www.ARD.de/x', 'https://ardmediathek.de'): self.assertTrue(links.blocked(url))
+        self.assertFalse(links.blocked('https://nabr.de/'))
 
     def test_all_scales_and_factors(self):
         self.build()
@@ -146,9 +178,12 @@ class SiteTests(unittest.TestCase):
             x,y=sorted((luminance(a),luminance(b)))
             return (y+.05)/(x+.05)
         css=(ROOT/'docs/stil.css').read_text()
-        for backgrounds, foregrounds, lightness, saturation in [
-            (('f6f5f0','e9e9e2'),('202c31','4b5a60','126363'),.28,.55),
-            (('121d24','1c2b33'),('edf1ee','b4c3c7','8ed6cc'),.78,.60),
+        # Helligkeit und Sättigung stammen aus der CSS-Datei: erst hell, dann dunkel
+        accents = [(int(l)/100, int(sat)/100) for sat,l in re.findall(r'\[class\*="accent-"\] \{ --accent:hsl\(var\(--hue\) (\d+)% (\d+)%\); \}', css)]
+        self.assertEqual(len(accents), 2)
+        for backgrounds, foregrounds, (lightness, saturation) in [
+            (('f6f5f0','e9e9e2'),('202c31','4b5a60','126363'),accents[0]),
+            (('121d24','1c2b33'),('edf1ee','b4c3c7','8ed6cc'),accents[1]),
         ]:
             for bg in backgrounds:
                 self.assertIn('#'+bg,css)

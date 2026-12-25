@@ -4,8 +4,10 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 import errno
+import html
 import json
 from pathlib import Path
+import re
 import socket
 import threading
 import time
@@ -20,7 +22,7 @@ except ImportError:
 BLOCKED = ('br.de', 'ardalpha.de', 'ardmediathek.de', 'ard.de')
 
 def blocked(url):
-    host = (urlsplit(url).hostname or '').lower()
+    host = (urlsplit(url).hostname or '').lower().rstrip('.')
     return any(host == h or host.endswith('.'+h) for h in BLOCKED)
 
 class ManualCheck(Exception):
@@ -85,6 +87,9 @@ def check(root, network=None, nur=None):
     urls = set()
     for path in sorted((root/'quelle/texte').glob('*.json')):
         urls.update(source_urls(json.loads(path.read_text(encoding='utf-8'))))
+    for path in sorted((root/'docs').glob('*.html')):
+        urls.update(html.unescape(u) for u in re.findall(r'href="(https://[^"]+)"', path.read_text(encoding='utf-8')))
+    urls = {u for u in urls if not re.match(r'https://www\.youtube\.com/watch\?v=', u) or u.rsplit('=', 1)[1] not in data}
     tasks += [('quelle', url) for url in sorted(urls)]
     if nur: tasks = [t for t in tasks if t[0] == nur]
     def one(task):

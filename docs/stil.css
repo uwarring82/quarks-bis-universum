@@ -12,6 +12,8 @@ nav { display:flex; flex-wrap:wrap; gap:.3rem 1rem; }
 nav a,footer a,.brand,.primary { display:inline-flex; align-items:center; min-height:44px; padding:.45rem .2rem; }
 main { padding-block:3.5rem; min-height:65vh; }
 h1 { font-size:clamp(2rem,4vw,3.8rem); line-height:1.12; font-weight:650; letter-spacing:-.035em; max-width:22ch; margin:.4rem 0 1.8rem; }
+.video h2 { font-size:1.45rem; margin-top:.6rem; }
+h4 { font-size:1.08rem; margin-bottom:.4rem; }
 h2 { font-size:1.7rem; line-height:1.25; margin-top:2.5rem; }
 h3 { font-size:1.25rem; line-height:1.35; }
 p { max-width:75ch; }

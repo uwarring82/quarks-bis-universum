@@ -102,14 +102,22 @@ def language(v):
 def metadata(v):
     return f"{v['kanal']} · {v['laenge_s']//60}:{v['laenge_s']%60:02d} min · {language(v)}"
 
-def video(v, parts=None):
+def title_html(v):
+    return f'<span lang="en">{esc(v["titel"])}</span>' if v['titel_sprache'] == 'en' else esc(v['titel'])
+
+ENGLISCHE_WERKE = re.compile('Cosmic View|Cosmic Zoom|A Rough Sketch|Powers of Ten|Cosmic Voyage|The Known Universe')
+
+def work_html(text):
+    return ENGLISCHE_WERKE.sub(lambda m: f'<span lang="en">{m.group(0)}</span>', esc(text))
+
+def video(v, parts=None, level=3):
     year = v['jahr'] if v['jahr'] is not None else 'hochgeladen '+v['hochgeladen'][:4]
     cc = '1' if v['sprache'] != 'de' and v['untertitel']['de'] is not None else '0'
-    body = f'<article class="video" data-video="{esc(v["id"])}" data-cc="{cc}"><p class="eyebrow">FILM · {esc(year)}</p><h3>{esc(v["titel"])}</h3><p>{esc(metadata(v))}</p>'
+    body = f'<article class="video" data-video="{esc(v["id"])}" data-cc="{cc}"><p class="eyebrow">FILM · {esc(year)}</p><h{level} id="titel-{esc(v["id"])}">{title_html(v)}</h{level}><p>{esc(metadata(v))}</p>'
     if v.get('lizenz'): body += '<p>Lizenz: '+esc(v['lizenz'])+'</p>'
-    body += f'<div class="video-stage"><div class="placeholder"><span class="play-symbol" aria-hidden="true">▷</span><button hidden class="load-video" aria-label="Video laden und abspielen: {esc(v["titel"])}" data-title="{esc(v["titel"])}">Video laden und abspielen</button><p class="privacy">Beim Abspielen wird das Video von YouTube geladen. Dabei erhält Google deine IP-Adresse und kann Daten auf deinem Gerät speichern.</p></div></div><button hidden class="close-video">Video schließen</button><p>'+external('https://www.youtube.com/watch?v='+v['id'], 'Bei YouTube ansehen')+'</p>'
-    if parts: body += sentences(parts['inhalt'])+'<h3>Aus heutiger Sicht</h3>'+sentences(parts['heute'])
-    else: body += '<p>Text folgt.</p><h3>Aus heutiger Sicht</h3><p>Text folgt.</p>'
+    body += f'<div class="video-stage"><div class="placeholder"><span class="play-symbol" aria-hidden="true">▷</span><button hidden class="load-video" id="start-{esc(v["id"])}" aria-labelledby="start-{esc(v["id"])} titel-{esc(v["id"])}" aria-describedby="hinweis-{esc(v["id"])}" data-title="{esc(v["titel"])}">Video laden und abspielen</button><p class="privacy" id="hinweis-{esc(v["id"])}">Beim Abspielen wird das Video von YouTube geladen. Dabei erhält Google deine IP-Adresse und kann Daten auf deinem Gerät speichern.</p></div></div><button hidden class="close-video">Video schließen</button><p>'+external('https://www.youtube.com/watch?v='+v['id'], 'Bei YouTube ansehen')+'</p>'
+    if parts: body += sentences(parts['inhalt'])+f'<h{level+1}>Aus heutiger Sicht</h{level+1}>'+sentences(parts['heute'])
+    else: body += f'<p>Text folgt.</p><h{level+1}>Aus heutiger Sicht</h{level+1}><p>Text folgt.</p>'
     return body+'</article>'
 
 def page(title, body, description, cls='', aktiv=None):
@@ -125,6 +133,12 @@ def build(root=ROOT, strict=False):
     for vid, v in videos.items():
         if not VIDEO_ID.fullmatch(vid) or v['id'] != vid: raise ValueError(f'Ungültige Video-id: {vid}')
         secure_url(v['kanal_url'])
+        if v.get('titel_sprache') not in ('de', 'en'): raise ValueError(f'Titelsprache fehlt: {vid}')
+    ids = [e['id'] for e in entries(a)]
+    if len(ids) != len(set(ids)): raise ValueError('Doppelte Seiten-id')
+    exponents = [s['exponent'] for s in a['skalen']]
+    if any(type(e) is not int for e in exponents) or exponents != sorted(set(exponents)) or not -18 <= exponents[0] <= exponents[-1] <= 27:
+        raise ValueError('Exponenten müssen ganzzahlig, eindeutig und aufsteigend zwischen -18 und 27 sein')
     for entry in entries(a):
         if not re.fullmatch('[a-z0-9]+', entry['id']): raise ValueError('Ungültige Seiten-id')
         for vid in entry.get('videos', [])+entry.get('weitere', []):
@@ -144,7 +158,7 @@ def build(root=ROOT, strict=False):
     if invalid: print('Ungültige Texte: '+'; '.join(invalid))
     if strict and (missing or invalid): raise ValueError('Strenger Build: Texte fehlen oder sind ungültig')
     def prose(ident): return sentences(texts[ident]['text']) if ident in texts else '<p>Text folgt.</p>'
-    def films(entry): return ''.join(video(videos[v], texts.get(entry['id'], {}).get('videos', {}).get(v)) for v in entry.get('videos', []))
+    def films(entry, level=3): return ''.join(video(videos[v], texts.get(entry['id'], {}).get('videos', {}).get(v), level) for v in entry.get('videos', []))
     scales, pages = a['skalen'], {}
     body = f'<p class="eyebrow">VOM KLEINSTEN ZUM GRÖSSTEN</p><h1>{TITLE}</h1>'+prose('start')
     body += f'<a class="primary" href="skala-{scales[0]["id"]}.html">Reise beginnen →</a>'+strip(scales)+'<ul class="ways"><li><a href="skalen.html">Alle Größen</a></li><li><a href="zeitreise.html">Zeitreise: die Zoomfilme seit 1957</a></li><li><a href="erzaehler.html">Erzähler</a></li></ul><h2>Der Film, der den Rahmen gibt</h2>'+video(videos[a['rahmen']['start']], texts.get('start', {}).get('videos', {}).get(a['rahmen']['start']))
@@ -160,9 +174,9 @@ def build(root=ROOT, strict=False):
     pages['skalen.html'] = page('Größenreise', ruler+'</ol>', 'Alle Zehnerpotenzen von 10⁻¹⁸ bis 10²⁷ Metern.', aktiv='skalen.html')
     for i, s in enumerate(scales):
         body = f'<p class="eyebrow">STATION {i+1} VON {len(scales)}</p>{strip(scales, s["exponent"])}<p class="magnitude">{power(s["exponent"])} <span>m</span></p><h1>{esc(s["name"])}</h1>'+prose(s['id'])
-        body += films(s) if s['videos'] else '<p class="no-video">Zu dieser Größe haben wir noch kein gutes offizielles Video gefunden.</p>'
+        body += films(s, 2) if s['videos'] else '<p class="no-video">Zu dieser Größe haben wir noch kein gutes offizielles Video gefunden.</p>'
         if s['weitere']:
-            body += '<h2>Weitere Videos bei YouTube</h2><ul>'+''.join('<li>'+external('https://www.youtube.com/watch?v='+v, videos[v]['titel'])+' · '+esc(metadata(videos[v]))+'</li>' for v in s['weitere'])+'</ul>'
+            body += '<h2>Weitere Videos bei YouTube</h2><ul>'+''.join(f'<li lang="{videos[v]["titel_sprache"]}">'+external('https://www.youtube.com/watch?v='+v, videos[v]['titel'])+' <span lang="de">· '+esc(metadata(videos[v]))+'</span></li>' for v in s['weitere'])+'</ul>'
         body += '<nav class="neighbors" aria-label="Nächste Stationen">'
         for j, richtung in [(i-1, '← '), (i+1, '→ ')]:
             if 0 <= j < len(scales):
@@ -172,7 +186,7 @@ def build(root=ROOT, strict=False):
         pages[f'skala-{s["id"]}.html'] = page(s['name'], body+'</nav>', s['name']+' auf der Größenreise durch die Physik.', f'accent-{i}')
     body = '<h1>Eine Zeitreise der Perspektiven</h1>'
     for s in a['zeitreise']:
-        body += f'<section id="{s["id"]}"><p class="eyebrow">{s["jahr"]}</p><h2>{esc(s["werk"])}</h2>'+prose(s['id'])+(films(s) if s['videos'] else '<p>Kein offizielles Video gefunden.</p>')+'</section>'
+        body += f'<section id="{s["id"]}"><p class="eyebrow">{s["jahr"]}</p><h2>{work_html(s["werk"])}</h2>'+prose(s['id'])+(films(s) if s['videos'] else '<p>Kein offizielles Video gefunden.</p>')+'</section>'
     pages['zeitreise.html'] = page('Zeitreise', body, 'Sieben Stationen der Reise durch die Größenordnungen.', aktiv='zeitreise.html')
     body = '<h1>Menschen, die erklären</h1>'
     for s in a['erzaehler']:
